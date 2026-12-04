@@ -1,8 +1,9 @@
 {
   "questionFiles": [
     "questions/p.json",
-    "questions/7s.json"
+    "questions/7s.json",
+    "questions/7x.json"
   ],
   "kpCount": 131,
-  "questionCount": 360
+  "questionCount": 531
 }

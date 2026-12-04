@@ -3,6 +3,8 @@ import { compileCurriculum, EDITION_NOTES } from "./curriculum.js";
 import { buildEarly } from "./banks/early.js";
 import { buildG7s } from "./banks/g7s.js";
 import { buildG7sGeo } from "./banks/g7s-geo.js";
+import { buildG7x } from "./banks/g7x.js";
+import { buildG7xGeo } from "./banks/g7x-geo.js";
 import { MASTERY_DOC, ERROR_TYPES } from "../js/logic.js";
 
 const curriculum = compileCurriculum();
@@ -21,6 +23,10 @@ if (want("early")) buildEarly(curriculum.kpById, add);
 if (want("g7s")) {
   buildG7s(curriculum.kpById, add);
   buildG7sGeo(curriculum.kpById, add);
+}
+if (want("g7x")) {
+  buildG7x(curriculum.kpById, add);
+  buildG7xGeo(curriculum.kpById, add);
 }
 
 mkdirSync("data/questions", { recursive: true });
