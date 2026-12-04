@@ -2,8 +2,9 @@
   "questionFiles": [
     "questions/p.json",
     "questions/7s.json",
-    "questions/7x.json"
+    "questions/7x.json",
+    "questions/8s.json"
   ],
   "kpCount": 131,
-  "questionCount": 531
+  "questionCount": 693
 }
