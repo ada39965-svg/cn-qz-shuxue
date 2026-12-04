@@ -1,0 +1,3681 @@
+{
+  "books": [
+    {
+      "id": "p",
+      "grade": 0,
+      "semester": "小学",
+      "gradeLabel": "小学基础",
+      "edition": "小学基础（知识图谱根节点）",
+      "editionNote": "小学基础，用作前置根节点。"
+    },
+    {
+      "id": "7s",
+      "grade": 7,
+      "semester": "上",
+      "gradeLabel": "七年级上册",
+      "edition": "华东师大版（2024秋，2022课标）",
+      "editionNote": "依据华东师大出版社电子版目录，以及李文革《七年级上册修订前后内容对比》。共 4 章。"
+    },
+    {
+      "id": "7x",
+      "grade": 7,
+      "semester": "下",
+      "gradeLabel": "七年级下册",
+      "edition": "华东师大版（2024/2025，2022课标）",
+      "editionNote": "与七上连续编号：第 5–9 章为一元一次方程、一次方程组、一元一次不等式、三角形、轴对称平移与旋转。"
+    },
+    {
+      "id": "8s",
+      "grade": 8,
+      "semester": "上",
+      "gradeLabel": "八年级上册",
+      "edition": "华东师大版（2024，2022课标）",
+      "editionNote": "第 10–14 章。李文革文中称勾股定理为八年级上册第 13 章。"
+    },
+    {
+      "id": "8x",
+      "grade": 8,
+      "semester": "下",
+      "gradeLabel": "八年级下册",
+      "edition": "华东师大版（2024审定）",
+      "editionNote": "按带页码目录：第 15 章分式至第 19 章数据的分析（含箱线图）。"
+    },
+    {
+      "id": "9s",
+      "grade": 9,
+      "semester": "上",
+      "gradeLabel": "九年级上册",
+      "edition": "华东师大版（2026秋）",
+      "editionNote": "公开目录为第 20–24 章。中位线未单列成节，按 2022 课标放在相似性质中。"
+    },
+    {
+      "id": "9x",
+      "grade": 9,
+      "semester": "下",
+      "gradeLabel": "九年级下册",
+      "edition": "现行华师大版内容，章号顺延为第 25–27 章",
+      "editionNote": "截至 2026 年 11 月，未见与九上连续编号的九下正式目录。内容采用现行华师大版二次函数、圆、样本与总体，章号顺延为第 25–27 章。学校用书若仍是第 26–28 章，内容对应，章号以课本为准。"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "p-c0",
+      "bookId": "p",
+      "grade": 0,
+      "gradeLabel": "小学基础",
+      "semester": "小学",
+      "number": 0,
+      "title": "小学基础",
+      "order": 0,
+      "edition": "小学基础（知识图谱根节点）"
+    },
+    {
+      "id": "7s-c1",
+      "bookId": "7s",
+      "grade": 7,
+      "gradeLabel": "七年级上册",
+      "semester": "上",
+      "number": 1,
+      "title": "有理数",
+      "order": 1,
+      "edition": "华东师大版（2024秋，2022课标）"
+    },
+    {
+      "id": "7s-c2",
+      "bookId": "7s",
+      "grade": 7,
+      "gradeLabel": "七年级上册",
+      "semester": "上",
+      "number": 2,
+      "title": "整式及其加减",
+      "order": 2,
+      "edition": "华东师大版（2024秋，2022课标）"
+    },
+    {
+      "id": "7s-c3",
+      "bookId": "7s",
+      "grade": 7,
+      "gradeLabel": "七年级上册",
+      "semester": "上",
+      "number": 3,
+      "title": "图形的初步认识",
+      "order": 3,
+      "edition": "华东师大版（2024秋，2022课标）"
+    },
+    {
+      "id": "7s-c4",
+      "bookId": "7s",
+      "grade": 7,
+      "gradeLabel": "七年级上册",
+      "semester": "上",
+      "number": 4,
+      "title": "相交线和平行线",
+      "order": 4,
+      "edition": "华东师大版（2024秋，2022课标）"
+    },
+    {
+      "id": "7x-c5",
+      "bookId": "7x",
+      "grade": 7,
+      "gradeLabel": "七年级下册",
+      "semester": "下",
+      "number": 5,
+      "title": "一元一次方程",
+      "order": 5,
+      "edition": "华东师大版（2024/2025，2022课标）"
+    },
+    {
+      "id": "7x-c6",
+      "bookId": "7x",
+      "grade": 7,
+      "gradeLabel": "七年级下册",
+      "semester": "下",
+      "number": 6,
+      "title": "一次方程组",
+      "order": 6,
+      "edition": "华东师大版（2024/2025，2022课标）"
+    },
+    {
+      "id": "7x-c7",
+      "bookId": "7x",
+      "grade": 7,
+      "gradeLabel": "七年级下册",
+      "semester": "下",
+      "number": 7,
+      "title": "一元一次不等式",
+      "order": 7,
+      "edition": "华东师大版（2024/2025，2022课标）"
+    },
+    {
+      "id": "7x-c8",
+      "bookId": "7x",
+      "grade": 7,
+      "gradeLabel": "七年级下册",
+      "semester": "下",
+      "number": 8,
+      "title": "三角形",
+      "order": 8,
+      "edition": "华东师大版（2024/2025，2022课标）"
+    },
+    {
+      "id": "7x-c9",
+      "bookId": "7x",
+      "grade": 7,
+      "gradeLabel": "七年级下册",
+      "semester": "下",
+      "number": 9,
+      "title": "轴对称、平移与旋转",
+      "order": 9,
+      "edition": "华东师大版（2024/2025，2022课标）"
+    },
+    {
+      "id": "8s-c10",
+      "bookId": "8s",
+      "grade": 8,
+      "gradeLabel": "八年级上册",
+      "semester": "上",
+      "number": 10,
+      "title": "数的开方",
+      "order": 10,
+      "edition": "华东师大版（2024，2022课标）"
+    },
+    {
+      "id": "8s-c11",
+      "bookId": "8s",
+      "grade": 8,
+      "gradeLabel": "八年级上册",
+      "semester": "上",
+      "number": 11,
+      "title": "整式的乘除",
+      "order": 11,
+      "edition": "华东师大版（2024，2022课标）"
+    },
+    {
+      "id": "8s-c12",
+      "bookId": "8s",
+      "grade": 8,
+      "gradeLabel": "八年级上册",
+      "semester": "上",
+      "number": 12,
+      "title": "全等三角形",
+      "order": 12,
+      "edition": "华东师大版（2024，2022课标）"
+    },
+    {
+      "id": "8s-c13",
+      "bookId": "8s",
+      "grade": 8,
+      "gradeLabel": "八年级上册",
+      "semester": "上",
+      "number": 13,
+      "title": "勾股定理",
+      "order": 13,
+      "edition": "华东师大版（2024，2022课标）"
+    },
+    {
+      "id": "8s-c14",
+      "bookId": "8s",
+      "grade": 8,
+      "gradeLabel": "八年级上册",
+      "semester": "上",
+      "number": 14,
+      "title": "数据的收集与表示",
+      "order": 14,
+      "edition": "华东师大版（2024，2022课标）"
+    },
+    {
+      "id": "8x-c15",
+      "bookId": "8x",
+      "grade": 8,
+      "gradeLabel": "八年级下册",
+      "semester": "下",
+      "number": 15,
+      "title": "分式",
+      "order": 15,
+      "edition": "华东师大版（2024审定）"
+    },
+    {
+      "id": "8x-c16",
+      "bookId": "8x",
+      "grade": 8,
+      "gradeLabel": "八年级下册",
+      "semester": "下",
+      "number": 16,
+      "title": "函数及其图象",
+      "order": 16,
+      "edition": "华东师大版（2024审定）"
+    },
+    {
+      "id": "8x-c17",
+      "bookId": "8x",
+      "grade": 8,
+      "gradeLabel": "八年级下册",
+      "semester": "下",
+      "number": 17,
+      "title": "平行四边形",
+      "order": 17,
+      "edition": "华东师大版（2024审定）"
+    },
+    {
+      "id": "8x-c18",
+      "bookId": "8x",
+      "grade": 8,
+      "gradeLabel": "八年级下册",
+      "semester": "下",
+      "number": 18,
+      "title": "矩形、菱形与正方形",
+      "order": 18,
+      "edition": "华东师大版（2024审定）"
+    },
+    {
+      "id": "8x-c19",
+      "bookId": "8x",
+      "grade": 8,
+      "gradeLabel": "八年级下册",
+      "semester": "下",
+      "number": 19,
+      "title": "数据的分析",
+      "order": 19,
+      "edition": "华东师大版（2024审定）"
+    },
+    {
+      "id": "9s-c20",
+      "bookId": "9s",
+      "grade": 9,
+      "gradeLabel": "九年级上册",
+      "semester": "上",
+      "number": 20,
+      "title": "二次根式",
+      "order": 20,
+      "edition": "华东师大版（2026秋）"
+    },
+    {
+      "id": "9s-c21",
+      "bookId": "9s",
+      "grade": 9,
+      "gradeLabel": "九年级上册",
+      "semester": "上",
+      "number": 21,
+      "title": "一元二次方程",
+      "order": 21,
+      "edition": "华东师大版（2026秋）"
+    },
+    {
+      "id": "9s-c22",
+      "bookId": "9s",
+      "grade": 9,
+      "gradeLabel": "九年级上册",
+      "semester": "上",
+      "number": 22,
+      "title": "图形的相似",
+      "order": 22,
+      "edition": "华东师大版（2026秋）"
+    },
+    {
+      "id": "9s-c23",
+      "bookId": "9s",
+      "grade": 9,
+      "gradeLabel": "九年级上册",
+      "semester": "上",
+      "number": 23,
+      "title": "解直角三角形",
+      "order": 23,
+      "edition": "华东师大版（2026秋）"
+    },
+    {
+      "id": "9s-c24",
+      "bookId": "9s",
+      "grade": 9,
+      "gradeLabel": "九年级上册",
+      "semester": "上",
+      "number": 24,
+      "title": "随机事件及其概率",
+      "order": 24,
+      "edition": "华东师大版（2026秋）"
+    },
+    {
+      "id": "9x-c25",
+      "bookId": "9x",
+      "grade": 9,
+      "gradeLabel": "九年级下册",
+      "semester": "下",
+      "number": 25,
+      "title": "二次函数",
+      "order": 25,
+      "edition": "现行华师大版内容，章号顺延为第 25–27 章"
+    },
+    {
+      "id": "9x-c26",
+      "bookId": "9x",
+      "grade": 9,
+      "gradeLabel": "九年级下册",
+      "semester": "下",
+      "number": 26,
+      "title": "圆",
+      "order": 26,
+      "edition": "现行华师大版内容，章号顺延为第 25–27 章"
+    },
+    {
+      "id": "9x-c27",
+      "bookId": "9x",
+      "grade": 9,
+      "gradeLabel": "九年级下册",
+      "semester": "下",
+      "number": 27,
+      "title": "样本与总体",
+      "order": 27,
+      "edition": "现行华师大版内容，章号顺延为第 25–27 章"
+    }
+  ],
+  "sections": [
+    {
+      "id": "p-c0-s1",
+      "chapterId": "p-c0",
+      "bookId": "p",
+      "number": "P.1",
+      "title": "数与运算"
+    },
+    {
+      "id": "p-c0-s2",
+      "chapterId": "p-c0",
+      "bookId": "p",
+      "number": "P.2",
+      "title": "数量关系与图形"
+    },
+    {
+      "id": "7s-c1-s1",
+      "chapterId": "7s-c1",
+      "bookId": "7s",
+      "number": "1.1",
+      "title": "有理数的引入"
+    },
+    {
+      "id": "7s-c1-s2",
+      "chapterId": "7s-c1",
+      "bookId": "7s",
+      "number": "1.2",
+      "title": "数轴"
+    },
+    {
+      "id": "7s-c1-s3",
+      "chapterId": "7s-c1",
+      "bookId": "7s",
+      "number": "1.3",
+      "title": "相反数"
+    },
+    {
+      "id": "7s-c1-s4",
+      "chapterId": "7s-c1",
+      "bookId": "7s",
+      "number": "1.4",
+      "title": "绝对值"
+    },
+    {
+      "id": "7s-c1-s5",
+      "chapterId": "7s-c1",
+      "bookId": "7s",
+      "number": "1.5",
+      "title": "有理数的大小比较"
+    },
+    {
+      "id": "7s-c1-s6",
+      "chapterId": "7s-c1",
+      "bookId": "7s",
+      "number": "1.6",
+      "title": "有理数的加法"
+    },
+    {
+      "id": "7s-c1-s7",
+      "chapterId": "7s-c1",
+      "bookId": "7s",
+      "number": "1.7",
+      "title": "有理数的减法"
+    },
+    {
+      "id": "7s-c1-s8",
+      "chapterId": "7s-c1",
+      "bookId": "7s",
+      "number": "1.8",
+      "title": "有理数的加减混合运算"
+    },
+    {
+      "id": "7s-c1-s9",
+      "chapterId": "7s-c1",
+      "bookId": "7s",
+      "number": "1.9",
+      "title": "有理数的乘法"
+    },
+    {
+      "id": "7s-c1-s10",
+      "chapterId": "7s-c1",
+      "bookId": "7s",
+      "number": "1.10",
+      "title": "有理数的除法"
+    },
+    {
+      "id": "7s-c1-s11",
+      "chapterId": "7s-c1",
+      "bookId": "7s",
+      "number": "1.11",
+      "title": "有理数的乘方"
+    },
+    {
+      "id": "7s-c1-s12",
+      "chapterId": "7s-c1",
+      "bookId": "7s",
+      "number": "1.12",
+      "title": "有理数的混合运算"
+    },
+    {
+      "id": "7s-c1-s13",
+      "chapterId": "7s-c1",
+      "bookId": "7s",
+      "number": "1.13",
+      "title": "近似数"
+    },
+    {
+      "id": "7s-c1-s14",
+      "chapterId": "7s-c1",
+      "bookId": "7s",
+      "number": "1.14",
+      "title": "用计算器进行计算"
+    },
+    {
+      "id": "7s-c2-s1",
+      "chapterId": "7s-c2",
+      "bookId": "7s",
+      "number": "2.1",
+      "title": "列代数式"
+    },
+    {
+      "id": "7s-c2-s2",
+      "chapterId": "7s-c2",
+      "bookId": "7s",
+      "number": "2.2",
+      "title": "代数式的值"
+    },
+    {
+      "id": "7s-c2-s3",
+      "chapterId": "7s-c2",
+      "bookId": "7s",
+      "number": "2.3",
+      "title": "整式"
+    },
+    {
+      "id": "7s-c2-s4",
+      "chapterId": "7s-c2",
+      "bookId": "7s",
+      "number": "2.4",
+      "title": "整式的加减"
+    },
+    {
+      "id": "7s-c3-s1",
+      "chapterId": "7s-c3",
+      "bookId": "7s",
+      "number": "3.1",
+      "title": "生活中的立体图形"
+    },
+    {
+      "id": "7s-c3-s2",
+      "chapterId": "7s-c3",
+      "bookId": "7s",
+      "number": "3.2",
+      "title": "立体图形的视图"
+    },
+    {
+      "id": "7s-c3-s3",
+      "chapterId": "7s-c3",
+      "bookId": "7s",
+      "number": "3.3",
+      "title": "立体图形的表面展开图"
+    },
+    {
+      "id": "7s-c3-s4",
+      "chapterId": "7s-c3",
+      "bookId": "7s",
+      "number": "3.4",
+      "title": "平面图形"
+    },
+    {
+      "id": "7s-c3-s5",
+      "chapterId": "7s-c3",
+      "bookId": "7s",
+      "number": "3.5",
+      "title": "最基本的图形——点和线"
+    },
+    {
+      "id": "7s-c3-s6",
+      "chapterId": "7s-c3",
+      "bookId": "7s",
+      "number": "3.6",
+      "title": "角"
+    },
+    {
+      "id": "7s-c4-s1",
+      "chapterId": "7s-c4",
+      "bookId": "7s",
+      "number": "4.1",
+      "title": "相交线"
+    },
+    {
+      "id": "7s-c4-s2",
+      "chapterId": "7s-c4",
+      "bookId": "7s",
+      "number": "4.2",
+      "title": "平行线"
+    },
+    {
+      "id": "7x-c5-s1",
+      "chapterId": "7x-c5",
+      "bookId": "7x",
+      "number": "5.1",
+      "title": "从实际问题到方程"
+    },
+    {
+      "id": "7x-c5-s2",
+      "chapterId": "7x-c5",
+      "bookId": "7x",
+      "number": "5.2",
+      "title": "解一元一次方程"
+    },
+    {
+      "id": "7x-c5-s3",
+      "chapterId": "7x-c5",
+      "bookId": "7x",
+      "number": "5.3",
+      "title": "实践与探究"
+    },
+    {
+      "id": "7x-c6-s1",
+      "chapterId": "7x-c6",
+      "bookId": "7x",
+      "number": "6.1",
+      "title": "二元一次方程组和它的解"
+    },
+    {
+      "id": "7x-c6-s2",
+      "chapterId": "7x-c6",
+      "bookId": "7x",
+      "number": "6.2",
+      "title": "二元一次方程组的解法"
+    },
+    {
+      "id": "7x-c6-s3",
+      "chapterId": "7x-c6",
+      "bookId": "7x",
+      "number": "6.3",
+      "title": "三元一次方程组及其解法"
+    },
+    {
+      "id": "7x-c6-s4",
+      "chapterId": "7x-c6",
+      "bookId": "7x",
+      "number": "6.4",
+      "title": "实践与探究"
+    },
+    {
+      "id": "7x-c7-s1",
+      "chapterId": "7x-c7",
+      "bookId": "7x",
+      "number": "7.1",
+      "title": "认识不等式"
+    },
+    {
+      "id": "7x-c7-s2",
+      "chapterId": "7x-c7",
+      "bookId": "7x",
+      "number": "7.3",
+      "title": "解一元一次不等式"
+    },
+    {
+      "id": "7x-c7-s3",
+      "chapterId": "7x-c7",
+      "bookId": "7x",
+      "number": "7.4",
+      "title": "解一元一次不等式组"
+    },
+    {
+      "id": "7x-c8-s1",
+      "chapterId": "7x-c8",
+      "bookId": "7x",
+      "number": "8.1",
+      "title": "与三角形有关的边和角"
+    },
+    {
+      "id": "7x-c8-s2",
+      "chapterId": "7x-c8",
+      "bookId": "7x",
+      "number": "8.2",
+      "title": "多边形的内角和与外角和"
+    },
+    {
+      "id": "7x-c8-s3",
+      "chapterId": "7x-c8",
+      "bookId": "7x",
+      "number": "8.3",
+      "title": "用正多边形铺设地面"
+    },
+    {
+      "id": "7x-c9-s1",
+      "chapterId": "7x-c9",
+      "bookId": "7x",
+      "number": "9.1",
+      "title": "轴对称"
+    },
+    {
+      "id": "7x-c9-s2",
+      "chapterId": "7x-c9",
+      "bookId": "7x",
+      "number": "9.2",
+      "title": "平移"
+    },
+    {
+      "id": "7x-c9-s3",
+      "chapterId": "7x-c9",
+      "bookId": "7x",
+      "number": "9.3",
+      "title": "旋转"
+    },
+    {
+      "id": "7x-c9-s4",
+      "chapterId": "7x-c9",
+      "bookId": "7x",
+      "number": "9.4",
+      "title": "中心对称"
+    },
+    {
+      "id": "7x-c9-s5",
+      "chapterId": "7x-c9",
+      "bookId": "7x",
+      "number": "9.5",
+      "title": "图形的全等"
+    },
+    {
+      "id": "8s-c10-s1",
+      "chapterId": "8s-c10",
+      "bookId": "8s",
+      "number": "10.1",
+      "title": "平方根和立方根"
+    },
+    {
+      "id": "8s-c10-s2",
+      "chapterId": "8s-c10",
+      "bookId": "8s",
+      "number": "10.2",
+      "title": "实数"
+    },
+    {
+      "id": "8s-c11-s1",
+      "chapterId": "8s-c11",
+      "bookId": "8s",
+      "number": "11.1",
+      "title": "幂的运算"
+    },
+    {
+      "id": "8s-c11-s2",
+      "chapterId": "8s-c11",
+      "bookId": "8s",
+      "number": "11.2",
+      "title": "整式的乘法"
+    },
+    {
+      "id": "8s-c11-s3",
+      "chapterId": "8s-c11",
+      "bookId": "8s",
+      "number": "11.3",
+      "title": "乘法公式"
+    },
+    {
+      "id": "8s-c11-s4",
+      "chapterId": "8s-c11",
+      "bookId": "8s",
+      "number": "11.4",
+      "title": "整式的除法"
+    },
+    {
+      "id": "8s-c11-s5",
+      "chapterId": "8s-c11",
+      "bookId": "8s",
+      "number": "11.5",
+      "title": "因式分解"
+    },
+    {
+      "id": "8s-c12-s1",
+      "chapterId": "8s-c12",
+      "bookId": "8s",
+      "number": "12.1",
+      "title": "命题、定义、定理与证明"
+    },
+    {
+      "id": "8s-c12-s2",
+      "chapterId": "8s-c12",
+      "bookId": "8s",
+      "number": "12.2",
+      "title": "三角形全等的判定"
+    },
+    {
+      "id": "8s-c12-s3",
+      "chapterId": "8s-c12",
+      "bookId": "8s",
+      "number": "12.3",
+      "title": "等腰三角形"
+    },
+    {
+      "id": "8s-c12-s4",
+      "chapterId": "8s-c12",
+      "bookId": "8s",
+      "number": "12.4",
+      "title": "逆命题和逆定理"
+    },
+    {
+      "id": "8s-c13-s1",
+      "chapterId": "8s-c13",
+      "bookId": "8s",
+      "number": "13.1",
+      "title": "勾股定理及其逆定理"
+    },
+    {
+      "id": "8s-c13-s2",
+      "chapterId": "8s-c13",
+      "bookId": "8s",
+      "number": "13.2",
+      "title": "勾股定理的应用"
+    },
+    {
+      "id": "8s-c14-s1",
+      "chapterId": "8s-c14",
+      "bookId": "8s",
+      "number": "14.1",
+      "title": "数据的收集"
+    },
+    {
+      "id": "8s-c14-s2",
+      "chapterId": "8s-c14",
+      "bookId": "8s",
+      "number": "14.2",
+      "title": "数据的表示"
+    },
+    {
+      "id": "8x-c15-s1",
+      "chapterId": "8x-c15",
+      "bookId": "8x",
+      "number": "15.1",
+      "title": "分式及其基本性质"
+    },
+    {
+      "id": "8x-c15-s2",
+      "chapterId": "8x-c15",
+      "bookId": "8x",
+      "number": "15.2",
+      "title": "分式的运算"
+    },
+    {
+      "id": "8x-c15-s3",
+      "chapterId": "8x-c15",
+      "bookId": "8x",
+      "number": "15.3",
+      "title": "可化为一元一次方程的分式方程"
+    },
+    {
+      "id": "8x-c15-s4",
+      "chapterId": "8x-c15",
+      "bookId": "8x",
+      "number": "15.4",
+      "title": "零指数幂与负整数指数幂"
+    },
+    {
+      "id": "8x-c16-s1",
+      "chapterId": "8x-c16",
+      "bookId": "8x",
+      "number": "16.1",
+      "title": "变量与函数"
+    },
+    {
+      "id": "8x-c16-s2",
+      "chapterId": "8x-c16",
+      "bookId": "8x",
+      "number": "16.2",
+      "title": "函数的图象"
+    },
+    {
+      "id": "8x-c16-s3",
+      "chapterId": "8x-c16",
+      "bookId": "8x",
+      "number": "16.3",
+      "title": "一次函数"
+    },
+    {
+      "id": "8x-c16-s4",
+      "chapterId": "8x-c16",
+      "bookId": "8x",
+      "number": "16.4",
+      "title": "反比例函数"
+    },
+    {
+      "id": "8x-c16-s5",
+      "chapterId": "8x-c16",
+      "bookId": "8x",
+      "number": "16.5",
+      "title": "实践与探索"
+    },
+    {
+      "id": "8x-c17-s1",
+      "chapterId": "8x-c17",
+      "bookId": "8x",
+      "number": "17.1",
+      "title": "平行四边形的性质"
+    },
+    {
+      "id": "8x-c17-s2",
+      "chapterId": "8x-c17",
+      "bookId": "8x",
+      "number": "17.2",
+      "title": "平行四边形的判定"
+    },
+    {
+      "id": "8x-c18-s1",
+      "chapterId": "8x-c18",
+      "bookId": "8x",
+      "number": "18.1",
+      "title": "矩形"
+    },
+    {
+      "id": "8x-c18-s2",
+      "chapterId": "8x-c18",
+      "bookId": "8x",
+      "number": "18.2",
+      "title": "菱形"
+    },
+    {
+      "id": "8x-c18-s3",
+      "chapterId": "8x-c18",
+      "bookId": "8x",
+      "number": "18.3",
+      "title": "正方形"
+    },
+    {
+      "id": "8x-c19-s1",
+      "chapterId": "8x-c19",
+      "bookId": "8x",
+      "number": "19.1",
+      "title": "数据的集中趋势"
+    },
+    {
+      "id": "8x-c19-s2",
+      "chapterId": "8x-c19",
+      "bookId": "8x",
+      "number": "19.2",
+      "title": "数据的离散程度"
+    },
+    {
+      "id": "8x-c19-s3",
+      "chapterId": "8x-c19",
+      "bookId": "8x",
+      "number": "19.3",
+      "title": "借助箱线图描述数据的分布"
+    },
+    {
+      "id": "9s-c20-s1",
+      "chapterId": "9s-c20",
+      "bookId": "9s",
+      "number": "20.1",
+      "title": "认识二次根式"
+    },
+    {
+      "id": "9s-c20-s2",
+      "chapterId": "9s-c20",
+      "bookId": "9s",
+      "number": "20.2",
+      "title": "二次根式的乘除"
+    },
+    {
+      "id": "9s-c20-s3",
+      "chapterId": "9s-c20",
+      "bookId": "9s",
+      "number": "20.3",
+      "title": "二次根式的加减"
+    },
+    {
+      "id": "9s-c21-s1",
+      "chapterId": "9s-c21",
+      "bookId": "9s",
+      "number": "21.1",
+      "title": "认识一元二次方程"
+    },
+    {
+      "id": "9s-c21-s2",
+      "chapterId": "9s-c21",
+      "bookId": "9s",
+      "number": "21.2",
+      "title": "一元二次方程的解法"
+    },
+    {
+      "id": "9s-c21-s3",
+      "chapterId": "9s-c21",
+      "bookId": "9s",
+      "number": "21.3",
+      "title": "实践与探索"
+    },
+    {
+      "id": "9s-c22-s1",
+      "chapterId": "9s-c22",
+      "bookId": "9s",
+      "number": "22.1",
+      "title": "成比例线段"
+    },
+    {
+      "id": "9s-c22-s2",
+      "chapterId": "9s-c22",
+      "bookId": "9s",
+      "number": "22.2",
+      "title": "相似图形"
+    },
+    {
+      "id": "9s-c22-s3",
+      "chapterId": "9s-c22",
+      "bookId": "9s",
+      "number": "22.3",
+      "title": "相似三角形"
+    },
+    {
+      "id": "9s-c22-s4",
+      "chapterId": "9s-c22",
+      "bookId": "9s",
+      "number": "22.4",
+      "title": "位似图形"
+    },
+    {
+      "id": "9s-c22-s5",
+      "chapterId": "9s-c22",
+      "bookId": "9s",
+      "number": "22.5",
+      "title": "图形与坐标"
+    },
+    {
+      "id": "9s-c23-s1",
+      "chapterId": "9s-c23",
+      "bookId": "9s",
+      "number": "23.2",
+      "title": "直角三角形的性质"
+    },
+    {
+      "id": "9s-c23-s2",
+      "chapterId": "9s-c23",
+      "bookId": "9s",
+      "number": "23.3",
+      "title": "锐角三角函数"
+    },
+    {
+      "id": "9s-c23-s3",
+      "chapterId": "9s-c23",
+      "bookId": "9s",
+      "number": "23.4",
+      "title": "解直角三角形"
+    },
+    {
+      "id": "9s-c24-s1",
+      "chapterId": "9s-c24",
+      "bookId": "9s",
+      "number": "24.1",
+      "title": "在重复试验中观察随机现象"
+    },
+    {
+      "id": "9s-c24-s2",
+      "chapterId": "9s-c24",
+      "bookId": "9s",
+      "number": "24.2",
+      "title": "随机事件的概率"
+    },
+    {
+      "id": "9x-c25-s1",
+      "chapterId": "9x-c25",
+      "bookId": "9x",
+      "number": "25.1",
+      "title": "二次函数"
+    },
+    {
+      "id": "9x-c25-s2",
+      "chapterId": "9x-c25",
+      "bookId": "9x",
+      "number": "25.2",
+      "title": "二次函数的图象与性质"
+    },
+    {
+      "id": "9x-c25-s3",
+      "chapterId": "9x-c25",
+      "bookId": "9x",
+      "number": "25.3",
+      "title": "实践与探索"
+    },
+    {
+      "id": "9x-c26-s1",
+      "chapterId": "9x-c26",
+      "bookId": "9x",
+      "number": "26.1",
+      "title": "圆的认识"
+    },
+    {
+      "id": "9x-c26-s2",
+      "chapterId": "9x-c26",
+      "bookId": "9x",
+      "number": "26.2",
+      "title": "与圆有关的位置关系"
+    },
+    {
+      "id": "9x-c26-s3",
+      "chapterId": "9x-c26",
+      "bookId": "9x",
+      "number": "26.3",
+      "title": "圆中的计算问题"
+    },
+    {
+      "id": "9x-c26-s4",
+      "chapterId": "9x-c26",
+      "bookId": "9x",
+      "number": "26.4",
+      "title": "正多边形和圆"
+    },
+    {
+      "id": "9x-c27-s1",
+      "chapterId": "9x-c27",
+      "bookId": "9x",
+      "number": "27.1",
+      "title": "抽样调查的意义"
+    },
+    {
+      "id": "9x-c27-s2",
+      "chapterId": "9x-c27",
+      "bookId": "9x",
+      "number": "27.2",
+      "title": "用样本估计总体"
+    },
+    {
+      "id": "9x-c27-s3",
+      "chapterId": "9x-c27",
+      "bookId": "9x",
+      "number": "27.3",
+      "title": "借助调查作决策"
+    }
+  ],
+  "kps": [
+    {
+      "id": "kp-p-int",
+      "name": "整数四则运算",
+      "description": "整数加、减、乘、除和运算顺序。",
+      "prereq": [],
+      "grade": 0,
+      "gradeLabel": "小学基础",
+      "semester": "小学",
+      "bookId": "p",
+      "chapterId": "p-c0",
+      "chapterTitle": "小学基础",
+      "chapterNumber": 0,
+      "chapterOrder": 0,
+      "sectionId": "p-c0-s1",
+      "sectionTitle": "数与运算",
+      "sectionNumber": "P.1"
+    },
+    {
+      "id": "kp-p-frac",
+      "name": "分数四则运算",
+      "description": "同分母、异分母分数加减和分数乘除。",
+      "prereq": [
+        "kp-p-int"
+      ],
+      "grade": 0,
+      "gradeLabel": "小学基础",
+      "semester": "小学",
+      "bookId": "p",
+      "chapterId": "p-c0",
+      "chapterTitle": "小学基础",
+      "chapterNumber": 0,
+      "chapterOrder": 0,
+      "sectionId": "p-c0-s1",
+      "sectionTitle": "数与运算",
+      "sectionNumber": "P.1"
+    },
+    {
+      "id": "kp-p-dec",
+      "name": "小数四则运算",
+      "description": "小数加减乘除。",
+      "prereq": [
+        "kp-p-int"
+      ],
+      "grade": 0,
+      "gradeLabel": "小学基础",
+      "semester": "小学",
+      "bookId": "p",
+      "chapterId": "p-c0",
+      "chapterTitle": "小学基础",
+      "chapterNumber": 0,
+      "chapterOrder": 0,
+      "sectionId": "p-c0-s1",
+      "sectionTitle": "数与运算",
+      "sectionNumber": "P.1"
+    },
+    {
+      "id": "kp-p-percent",
+      "name": "百分数",
+      "description": "百分数、小数、分数互化。",
+      "prereq": [
+        "kp-p-dec"
+      ],
+      "grade": 0,
+      "gradeLabel": "小学基础",
+      "semester": "小学",
+      "bookId": "p",
+      "chapterId": "p-c0",
+      "chapterTitle": "小学基础",
+      "chapterNumber": 0,
+      "chapterOrder": 0,
+      "sectionId": "p-c0-s1",
+      "sectionTitle": "数与运算",
+      "sectionNumber": "P.1"
+    },
+    {
+      "id": "kp-p-ratio",
+      "name": "比和比例",
+      "description": "化简比、按比分配。",
+      "prereq": [
+        "kp-p-frac"
+      ],
+      "grade": 0,
+      "gradeLabel": "小学基础",
+      "semester": "小学",
+      "bookId": "p",
+      "chapterId": "p-c0",
+      "chapterTitle": "小学基础",
+      "chapterNumber": 0,
+      "chapterOrder": 0,
+      "sectionId": "p-c0-s2",
+      "sectionTitle": "数量关系与图形",
+      "sectionNumber": "P.2"
+    },
+    {
+      "id": "kp-p-rect",
+      "name": "长方形的周长与面积",
+      "description": "长方形、正方形的周长和面积。",
+      "prereq": [
+        "kp-p-int"
+      ],
+      "grade": 0,
+      "gradeLabel": "小学基础",
+      "semester": "小学",
+      "bookId": "p",
+      "chapterId": "p-c0",
+      "chapterTitle": "小学基础",
+      "chapterNumber": 0,
+      "chapterOrder": 0,
+      "sectionId": "p-c0-s2",
+      "sectionTitle": "数量关系与图形",
+      "sectionNumber": "P.2"
+    },
+    {
+      "id": "kp-p-circle",
+      "name": "圆的周长与面积",
+      "description": "用 π 计算圆的周长和面积。",
+      "prereq": [
+        "kp-p-dec"
+      ],
+      "grade": 0,
+      "gradeLabel": "小学基础",
+      "semester": "小学",
+      "bookId": "p",
+      "chapterId": "p-c0",
+      "chapterTitle": "小学基础",
+      "chapterNumber": 0,
+      "chapterOrder": 0,
+      "sectionId": "p-c0-s2",
+      "sectionTitle": "数量关系与图形",
+      "sectionNumber": "P.2"
+    },
+    {
+      "id": "kp-p-eq",
+      "name": "简易方程",
+      "description": "解 ax+b=c 且解为整数的方程。",
+      "prereq": [
+        "kp-p-int"
+      ],
+      "grade": 0,
+      "gradeLabel": "小学基础",
+      "semester": "小学",
+      "bookId": "p",
+      "chapterId": "p-c0",
+      "chapterTitle": "小学基础",
+      "chapterNumber": 0,
+      "chapterOrder": 0,
+      "sectionId": "p-c0-s2",
+      "sectionTitle": "数量关系与图形",
+      "sectionNumber": "P.2"
+    },
+    {
+      "id": "kp-pn",
+      "name": "正数与负数",
+      "description": "用正负数表示相反意义的量。",
+      "prereq": [
+        "kp-p-int"
+      ],
+      "grade": 7,
+      "gradeLabel": "七年级上册",
+      "semester": "上",
+      "bookId": "7s",
+      "chapterId": "7s-c1",
+      "chapterTitle": "第1章 有理数",
+      "chapterNumber": 1,
+      "chapterOrder": 1,
+      "sectionId": "7s-c1-s1",
+      "sectionTitle": "有理数的引入",
+      "sectionNumber": "1.1"
+    },
+    {
+      "id": "kp-rat",
+      "name": "有理数的分类",
+      "description": "整数和分数统称有理数。",
+      "prereq": [
+        "kp-pn",
+        "kp-p-frac"
+      ],
+      "grade": 7,
+      "gradeLabel": "七年级上册",
+      "semester": "上",
+      "bookId": "7s",
+      "chapterId": "7s-c1",
+      "chapterTitle": "第1章 有理数",
+      "chapterNumber": 1,
+      "chapterOrder": 1,
+      "sectionId": "7s-c1-s1",
+      "sectionTitle": "有理数的引入",
+      "sectionNumber": "1.1"
+    },
+    {
+      "id": "kp-axis",
+      "name": "数轴",
+      "description": "用数轴表示有理数并看位置。",
+      "prereq": [
+        "kp-pn"
+      ],
+      "grade": 7,
+      "gradeLabel": "七年级上册",
+      "semester": "上",
+      "bookId": "7s",
+      "chapterId": "7s-c1",
+      "chapterTitle": "第1章 有理数",
+      "chapterNumber": 1,
+      "chapterOrder": 1,
+      "sectionId": "7s-c1-s2",
+      "sectionTitle": "数轴",
+      "sectionNumber": "1.2"
+    },
+    {
+      "id": "kp-opp",
+      "name": "相反数",
+      "description": "和为 0 的两个数互为相反数。",
+      "prereq": [
+        "kp-axis"
+      ],
+      "grade": 7,
+      "gradeLabel": "七年级上册",
+      "semester": "上",
+      "bookId": "7s",
+      "chapterId": "7s-c1",
+      "chapterTitle": "第1章 有理数",
+      "chapterNumber": 1,
+      "chapterOrder": 1,
+      "sectionId": "7s-c1-s3",
+      "sectionTitle": "相反数",
+      "sectionNumber": "1.3"
+    },
+    {
+      "id": "kp-abs",
+      "name": "绝对值",
+      "description": "绝对值是到原点的距离，结果非负。",
+      "prereq": [
+        "kp-opp"
+      ],
+      "grade": 7,
+      "gradeLabel": "七年级上册",
+      "semester": "上",
+      "bookId": "7s",
+      "chapterId": "7s-c1",
+      "chapterTitle": "第1章 有理数",
+      "chapterNumber": 1,
+      "chapterOrder": 1,
+      "sectionId": "7s-c1-s4",
+      "sectionTitle": "绝对值",
+      "sectionNumber": "1.4"
+    },
+    {
+      "id": "kp-cmp",
+      "name": "有理数大小比较",
+      "description": "右边的数更大；两个负数中绝对值大的更小。",
+      "prereq": [
+        "kp-abs"
+      ],
+      "grade": 7,
+      "gradeLabel": "七年级上册",
+      "semester": "上",
+      "bookId": "7s",
+      "chapterId": "7s-c1",
+      "chapterTitle": "第1章 有理数",
+      "chapterNumber": 1,
+      "chapterOrder": 1,
+      "sectionId": "7s-c1-s5",
+      "sectionTitle": "有理数的大小比较",
+      "sectionNumber": "1.5"
+    },
+    {
+      "id": "kp-add",
+      "name": "有理数加法",
+      "description": "同号相加、异号相加以及与 0 相加。",
+      "prereq": [
+        "kp-cmp"
+      ],
+      "grade": 7,
+      "gradeLabel": "七年级上册",
+      "semester": "上",
+      "bookId": "7s",
+      "chapterId": "7s-c1",
+      "chapterTitle": "第1章 有理数",
+      "chapterNumber": 1,
+      "chapterOrder": 1,
+      "sectionId": "7s-c1-s6",
+      "sectionTitle": "有理数的加法",
+      "sectionNumber": "1.6"
+    },
+    {
+      "id": "kp-sub",
+      "name": "有理数减法",
+      "description": "减去一个数等于加上它的相反数。",
+      "prereq": [
+        "kp-add",
+        "kp-opp"
+      ],
+      "grade": 7,
+      "gradeLabel": "七年级上册",
+      "semester": "上",
+      "bookId": "7s",
+      "chapterId": "7s-c1",
+      "chapterTitle": "第1章 有理数",
+      "chapterNumber": 1,
+      "chapterOrder": 1,
+      "sectionId": "7s-c1-s7",
+      "sectionTitle": "有理数的减法",
+      "sectionNumber": "1.7"
+    },
+    {
+      "id": "kp-addmix",
+      "name": "加减混合运算",
+      "description": "把减法统一成加法。",
+      "prereq": [
+        "kp-sub"
+      ],
+      "grade": 7,
+      "gradeLabel": "七年级上册",
+      "semester": "上",
+      "bookId": "7s",
+      "chapterId": "7s-c1",
+      "chapterTitle": "第1章 有理数",
+      "chapterNumber": 1,
+      "chapterOrder": 1,
+      "sectionId": "7s-c1-s8",
+      "sectionTitle": "有理数的加减混合运算",
+      "sectionNumber": "1.8"
+    },
+    {
+      "id": "kp-mul",
+      "name": "有理数乘法",
+      "description": "符号法则：负因数个数为奇数时积为负。",
+      "prereq": [
+        "kp-add"
+      ],
+      "grade": 7,
+      "gradeLabel": "七年级上册",
+      "semester": "上",
+      "bookId": "7s",
+      "chapterId": "7s-c1",
+      "chapterTitle": "第1章 有理数",
+      "chapterNumber": 1,
+      "chapterOrder": 1,
+      "sectionId": "7s-c1-s9",
+      "sectionTitle": "有理数的乘法",
+      "sectionNumber": "1.9"
+    },
+    {
+      "id": "kp-div",
+      "name": "有理数除法",
+      "description": "除以一个不为 0 的数等于乘它的倒数。",
+      "prereq": [
+        "kp-mul",
+        "kp-p-frac"
+      ],
+      "grade": 7,
+      "gradeLabel": "七年级上册",
+      "semester": "上",
+      "bookId": "7s",
+      "chapterId": "7s-c1",
+      "chapterTitle": "第1章 有理数",
+      "chapterNumber": 1,
+      "chapterOrder": 1,
+      "sectionId": "7s-c1-s10",
+      "sectionTitle": "有理数的除法",
+      "sectionNumber": "1.10"
+    },
+    {
+      "id": "kp-pow",
+      "name": "乘方与科学记数法初步",
+      "description": "乘方是连乘；较大的数写成 a×10 的 n 次方。",
+      "prereq": [
+        "kp-mul"
+      ],
+      "grade": 7,
+      "gradeLabel": "七年级上册",
+      "semester": "上",
+      "bookId": "7s",
+      "chapterId": "7s-c1",
+      "chapterTitle": "第1章 有理数",
+      "chapterNumber": 1,
+      "chapterOrder": 1,
+      "sectionId": "7s-c1-s11",
+      "sectionTitle": "有理数的乘方",
+      "sectionNumber": "1.11"
+    },
+    {
+      "id": "kp-mix",
+      "name": "有理数混合运算",
+      "description": "先乘方，再乘除，后加减，有括号先算括号。",
+      "prereq": [
+        "kp-addmix",
+        "kp-div",
+        "kp-pow"
+      ],
+      "grade": 7,
+      "gradeLabel": "七年级上册",
+      "semester": "上",
+      "bookId": "7s",
+      "chapterId": "7s-c1",
+      "chapterTitle": "第1章 有理数",
+      "chapterNumber": 1,
+      "chapterOrder": 1,
+      "sectionId": "7s-c1-s12",
+      "sectionTitle": "有理数的混合运算",
+      "sectionNumber": "1.12"
+    },
+    {
+      "id": "kp-approx",
+      "name": "近似数",
+      "description": "四舍五入、精确度和有效数字。",
+      "prereq": [
+        "kp-p-dec"
+      ],
+      "grade": 7,
+      "gradeLabel": "七年级上册",
+      "semester": "上",
+      "bookId": "7s",
+      "chapterId": "7s-c1",
+      "chapterTitle": "第1章 有理数",
+      "chapterNumber": 1,
+      "chapterOrder": 1,
+      "sectionId": "7s-c1-s13",
+      "sectionTitle": "近似数",
+      "sectionNumber": "1.13"
+    },
+    {
+      "id": "kp-calc",
+      "name": "运算顺序与估算",
+      "description": "先确定运算顺序，再用估算检查数量级。",
+      "prereq": [
+        "kp-mix"
+      ],
+      "grade": 7,
+      "gradeLabel": "七年级上册",
+      "semester": "上",
+      "bookId": "7s",
+      "chapterId": "7s-c1",
+      "chapterTitle": "第1章 有理数",
+      "chapterNumber": 1,
+      "chapterOrder": 1,
+      "sectionId": "7s-c1-s14",
+      "sectionTitle": "用计算器进行计算",
+      "sectionNumber": "1.14"
+    },
+    {
+      "id": "kp-alg",
+      "name": "列代数式",
+      "description": "用字母表示数量关系。",
+      "prereq": [
+        "kp-pn"
+      ],
+      "grade": 7,
+      "gradeLabel": "七年级上册",
+      "semester": "上",
+      "bookId": "7s",
+      "chapterId": "7s-c2",
+      "chapterTitle": "第2章 整式及其加减",
+      "chapterNumber": 2,
+      "chapterOrder": 2,
+      "sectionId": "7s-c2-s1",
+      "sectionTitle": "列代数式",
+      "sectionNumber": "2.1"
+    },
+    {
+      "id": "kp-algval",
+      "name": "代数式的值",
+      "description": "把数代入字母并求值。",
+      "prereq": [
+        "kp-alg",
+        "kp-mix"
+      ],
+      "grade": 7,
+      "gradeLabel": "七年级上册",
+      "semester": "上",
+      "bookId": "7s",
+      "chapterId": "7s-c2",
+      "chapterTitle": "第2章 整式及其加减",
+      "chapterNumber": 2,
+      "chapterOrder": 2,
+      "sectionId": "7s-c2-s2",
+      "sectionTitle": "代数式的值",
+      "sectionNumber": "2.2"
+    },
+    {
+      "id": "kp-mono",
+      "name": "单项式与多项式",
+      "description": "系数、次数，以及升幂、降幂排列。",
+      "prereq": [
+        "kp-alg"
+      ],
+      "grade": 7,
+      "gradeLabel": "七年级上册",
+      "semester": "上",
+      "bookId": "7s",
+      "chapterId": "7s-c2",
+      "chapterTitle": "第2章 整式及其加减",
+      "chapterNumber": 2,
+      "chapterOrder": 2,
+      "sectionId": "7s-c2-s3",
+      "sectionTitle": "整式",
+      "sectionNumber": "2.3"
+    },
+    {
+      "id": "kp-like",
+      "name": "合并同类项",
+      "description": "系数相加，字母和指数不变。",
+      "prereq": [
+        "kp-mono",
+        "kp-mix"
+      ],
+      "grade": 7,
+      "gradeLabel": "七年级上册",
+      "semester": "上",
+      "bookId": "7s",
+      "chapterId": "7s-c2",
+      "chapterTitle": "第2章 整式及其加减",
+      "chapterNumber": 2,
+      "chapterOrder": 2,
+      "sectionId": "7s-c2-s4",
+      "sectionTitle": "整式的加减",
+      "sectionNumber": "2.4"
+    },
+    {
+      "id": "kp-paren",
+      "name": "去括号与整式加减",
+      "description": "括号前是减号时，各项都要变号。",
+      "prereq": [
+        "kp-like"
+      ],
+      "grade": 7,
+      "gradeLabel": "七年级上册",
+      "semester": "上",
+      "bookId": "7s",
+      "chapterId": "7s-c2",
+      "chapterTitle": "第2章 整式及其加减",
+      "chapterNumber": 2,
+      "chapterOrder": 2,
+      "sectionId": "7s-c2-s4",
+      "sectionTitle": "整式的加减",
+      "sectionNumber": "2.4"
+    },
+    {
+      "id": "kp-solid",
+      "name": "立体图形",
+      "description": "棱柱、棱锥、圆柱、圆锥和球。",
+      "prereq": [],
+      "grade": 7,
+      "gradeLabel": "七年级上册",
+      "semester": "上",
+      "bookId": "7s",
+      "chapterId": "7s-c3",
+      "chapterTitle": "第3章 图形的初步认识",
+      "chapterNumber": 3,
+      "chapterOrder": 3,
+      "sectionId": "7s-c3-s1",
+      "sectionTitle": "生活中的立体图形",
+      "sectionNumber": "3.1"
+    },
+    {
+      "id": "kp-view",
+      "name": "三视图",
+      "description": "主视图、左视图和俯视图。",
+      "prereq": [
+        "kp-solid"
+      ],
+      "grade": 7,
+      "gradeLabel": "七年级上册",
+      "semester": "上",
+      "bookId": "7s",
+      "chapterId": "7s-c3",
+      "chapterTitle": "第3章 图形的初步认识",
+      "chapterNumber": 3,
+      "chapterOrder": 3,
+      "sectionId": "7s-c3-s2",
+      "sectionTitle": "立体图形的视图",
+      "sectionNumber": "3.2"
+    },
+    {
+      "id": "kp-net",
+      "name": "表面展开图",
+      "description": "正方体展开图有 6 个面；圆柱侧面展开是长方形。",
+      "prereq": [
+        "kp-solid"
+      ],
+      "grade": 7,
+      "gradeLabel": "七年级上册",
+      "semester": "上",
+      "bookId": "7s",
+      "chapterId": "7s-c3",
+      "chapterTitle": "第3章 图形的初步认识",
+      "chapterNumber": 3,
+      "chapterOrder": 3,
+      "sectionId": "7s-c3-s3",
+      "sectionTitle": "立体图形的表面展开图",
+      "sectionNumber": "3.3"
+    },
+    {
+      "id": "kp-plane",
+      "name": "平面图形",
+      "description": "直线、射线、线段和常见多边形。",
+      "prereq": [
+        "kp-solid"
+      ],
+      "grade": 7,
+      "gradeLabel": "七年级上册",
+      "semester": "上",
+      "bookId": "7s",
+      "chapterId": "7s-c3",
+      "chapterTitle": "第3章 图形的初步认识",
+      "chapterNumber": 3,
+      "chapterOrder": 3,
+      "sectionId": "7s-c3-s4",
+      "sectionTitle": "平面图形",
+      "sectionNumber": "3.4"
+    },
+    {
+      "id": "kp-seg",
+      "name": "线段与中点",
+      "description": "线段和差、中点。",
+      "prereq": [
+        "kp-p-int"
+      ],
+      "grade": 7,
+      "gradeLabel": "七年级上册",
+      "semester": "上",
+      "bookId": "7s",
+      "chapterId": "7s-c3",
+      "chapterTitle": "第3章 图形的初步认识",
+      "chapterNumber": 3,
+      "chapterOrder": 3,
+      "sectionId": "7s-c3-s5",
+      "sectionTitle": "最基本的图形——点和线",
+      "sectionNumber": "3.5"
+    },
+    {
+      "id": "kp-ang",
+      "name": "角的运算",
+      "description": "角的和、差、倍。",
+      "prereq": [
+        "kp-seg"
+      ],
+      "grade": 7,
+      "gradeLabel": "七年级上册",
+      "semester": "上",
+      "bookId": "7s",
+      "chapterId": "7s-c3",
+      "chapterTitle": "第3章 图形的初步认识",
+      "chapterNumber": 3,
+      "chapterOrder": 3,
+      "sectionId": "7s-c3-s6",
+      "sectionTitle": "角",
+      "sectionNumber": "3.6"
+    },
+    {
+      "id": "kp-comp",
+      "name": "余角与补角",
+      "description": "和为 90° 互余，和为 180° 互补。",
+      "prereq": [
+        "kp-ang"
+      ],
+      "grade": 7,
+      "gradeLabel": "七年级上册",
+      "semester": "上",
+      "bookId": "7s",
+      "chapterId": "7s-c3",
+      "chapterTitle": "第3章 图形的初步认识",
+      "chapterNumber": 3,
+      "chapterOrder": 3,
+      "sectionId": "7s-c3-s6",
+      "sectionTitle": "角",
+      "sectionNumber": "3.6"
+    },
+    {
+      "id": "kp-vert",
+      "name": "对顶角",
+      "description": "对顶角相等。",
+      "prereq": [
+        "kp-ang"
+      ],
+      "grade": 7,
+      "gradeLabel": "七年级上册",
+      "semester": "上",
+      "bookId": "7s",
+      "chapterId": "7s-c4",
+      "chapterTitle": "第4章 相交线和平行线",
+      "chapterNumber": 4,
+      "chapterOrder": 4,
+      "sectionId": "7s-c4-s1",
+      "sectionTitle": "相交线",
+      "sectionNumber": "4.1"
+    },
+    {
+      "id": "kp-perp",
+      "name": "垂线",
+      "description": "垂直、点到直线的距离。",
+      "prereq": [
+        "kp-comp"
+      ],
+      "grade": 7,
+      "gradeLabel": "七年级上册",
+      "semester": "上",
+      "bookId": "7s",
+      "chapterId": "7s-c4",
+      "chapterTitle": "第4章 相交线和平行线",
+      "chapterNumber": 4,
+      "chapterOrder": 4,
+      "sectionId": "7s-c4-s1",
+      "sectionTitle": "相交线",
+      "sectionNumber": "4.1"
+    },
+    {
+      "id": "kp-angle3",
+      "name": "三线八角",
+      "description": "同位角、内错角、同旁内角。",
+      "prereq": [
+        "kp-vert"
+      ],
+      "grade": 7,
+      "gradeLabel": "七年级上册",
+      "semester": "上",
+      "bookId": "7s",
+      "chapterId": "7s-c4",
+      "chapterTitle": "第4章 相交线和平行线",
+      "chapterNumber": 4,
+      "chapterOrder": 4,
+      "sectionId": "7s-c4-s1",
+      "sectionTitle": "相交线",
+      "sectionNumber": "4.1"
+    },
+    {
+      "id": "kp-parj",
+      "name": "平行线的判定",
+      "description": "同位角相等、内错角相等或同旁内角互补，可判定平行。",
+      "prereq": [
+        "kp-angle3"
+      ],
+      "grade": 7,
+      "gradeLabel": "七年级上册",
+      "semester": "上",
+      "bookId": "7s",
+      "chapterId": "7s-c4",
+      "chapterTitle": "第4章 相交线和平行线",
+      "chapterNumber": 4,
+      "chapterOrder": 4,
+      "sectionId": "7s-c4-s2",
+      "sectionTitle": "平行线",
+      "sectionNumber": "4.2"
+    },
+    {
+      "id": "kp-parp",
+      "name": "平行线的性质",
+      "description": "两直线平行，则同位角相等、内错角相等、同旁内角互补。",
+      "prereq": [
+        "kp-parj"
+      ],
+      "grade": 7,
+      "gradeLabel": "七年级上册",
+      "semester": "上",
+      "bookId": "7s",
+      "chapterId": "7s-c4",
+      "chapterTitle": "第4章 相交线和平行线",
+      "chapterNumber": 4,
+      "chapterOrder": 4,
+      "sectionId": "7s-c4-s2",
+      "sectionTitle": "平行线",
+      "sectionNumber": "4.2"
+    },
+    {
+      "id": "kp-eqconcept",
+      "name": "方程与等式性质",
+      "description": "等式两边同加、同减、同乘、同除（除数不为 0），相等关系不变。",
+      "prereq": [
+        "kp-algval"
+      ],
+      "grade": 7,
+      "gradeLabel": "七年级下册",
+      "semester": "下",
+      "bookId": "7x",
+      "chapterId": "7x-c5",
+      "chapterTitle": "第5章 一元一次方程",
+      "chapterNumber": 5,
+      "chapterOrder": 5,
+      "sectionId": "7x-c5-s1",
+      "sectionTitle": "从实际问题到方程",
+      "sectionNumber": "5.1"
+    },
+    {
+      "id": "kp-eqsolve",
+      "name": "解一元一次方程",
+      "description": "去括号、移项、合并同类项、系数化为 1。",
+      "prereq": [
+        "kp-eqconcept",
+        "kp-paren"
+      ],
+      "grade": 7,
+      "gradeLabel": "七年级下册",
+      "semester": "下",
+      "bookId": "7x",
+      "chapterId": "7x-c5",
+      "chapterTitle": "第5章 一元一次方程",
+      "chapterNumber": 5,
+      "chapterOrder": 5,
+      "sectionId": "7x-c5-s2",
+      "sectionTitle": "解一元一次方程",
+      "sectionNumber": "5.2"
+    },
+    {
+      "id": "kp-eqapp",
+      "name": "一元一次方程的应用",
+      "description": "找等量关系列方程，并检验是否符合实际。",
+      "prereq": [
+        "kp-eqsolve",
+        "kp-p-percent"
+      ],
+      "grade": 7,
+      "gradeLabel": "七年级下册",
+      "semester": "下",
+      "bookId": "7x",
+      "chapterId": "7x-c5",
+      "chapterTitle": "第5章 一元一次方程",
+      "chapterNumber": 5,
+      "chapterOrder": 5,
+      "sectionId": "7x-c5-s3",
+      "sectionTitle": "实践与探究",
+      "sectionNumber": "5.3"
+    },
+    {
+      "id": "kp-sys",
+      "name": "二元一次方程组",
+      "description": "两个一次方程组成的方程组。",
+      "prereq": [
+        "kp-eqsolve"
+      ],
+      "grade": 7,
+      "gradeLabel": "七年级下册",
+      "semester": "下",
+      "bookId": "7x",
+      "chapterId": "7x-c6",
+      "chapterTitle": "第6章 一次方程组",
+      "chapterNumber": 6,
+      "chapterOrder": 6,
+      "sectionId": "7x-c6-s1",
+      "sectionTitle": "二元一次方程组和它的解",
+      "sectionNumber": "6.1"
+    },
+    {
+      "id": "kp-syssolve",
+      "name": "代入法与加减法",
+      "description": "消元求两个未知数。",
+      "prereq": [
+        "kp-sys"
+      ],
+      "grade": 7,
+      "gradeLabel": "七年级下册",
+      "semester": "下",
+      "bookId": "7x",
+      "chapterId": "7x-c6",
+      "chapterTitle": "第6章 一次方程组",
+      "chapterNumber": 6,
+      "chapterOrder": 6,
+      "sectionId": "7x-c6-s2",
+      "sectionTitle": "二元一次方程组的解法",
+      "sectionNumber": "6.2"
+    },
+    {
+      "id": "kp-sys3",
+      "name": "三元一次方程组",
+      "description": "逐个消元，化成二元一次方程组。",
+      "prereq": [
+        "kp-syssolve"
+      ],
+      "grade": 7,
+      "gradeLabel": "七年级下册",
+      "semester": "下",
+      "bookId": "7x",
+      "chapterId": "7x-c6",
+      "chapterTitle": "第6章 一次方程组",
+      "chapterNumber": 6,
+      "chapterOrder": 6,
+      "sectionId": "7x-c6-s3",
+      "sectionTitle": "三元一次方程组及其解法",
+      "sectionNumber": "6.3"
+    },
+    {
+      "id": "kp-sysapp",
+      "name": "方程组的应用",
+      "description": "设两个未知数列方程组。",
+      "prereq": [
+        "kp-syssolve"
+      ],
+      "grade": 7,
+      "gradeLabel": "七年级下册",
+      "semester": "下",
+      "bookId": "7x",
+      "chapterId": "7x-c6",
+      "chapterTitle": "第6章 一次方程组",
+      "chapterNumber": 6,
+      "chapterOrder": 6,
+      "sectionId": "7x-c6-s4",
+      "sectionTitle": "实践与探究",
+      "sectionNumber": "6.4"
+    },
+    {
+      "id": "kp-ineq",
+      "name": "不等式的性质",
+      "description": "乘除负数时不等号方向改变。",
+      "prereq": [
+        "kp-cmp",
+        "kp-eqconcept"
+      ],
+      "grade": 7,
+      "gradeLabel": "七年级下册",
+      "semester": "下",
+      "bookId": "7x",
+      "chapterId": "7x-c7",
+      "chapterTitle": "第7章 一元一次不等式",
+      "chapterNumber": 7,
+      "chapterOrder": 7,
+      "sectionId": "7x-c7-s1",
+      "sectionTitle": "认识不等式",
+      "sectionNumber": "7.1"
+    },
+    {
+      "id": "kp-ineqsolve",
+      "name": "解一元一次不等式",
+      "description": "解集用不等式表示。",
+      "prereq": [
+        "kp-ineq",
+        "kp-eqsolve"
+      ],
+      "grade": 7,
+      "gradeLabel": "七年级下册",
+      "semester": "下",
+      "bookId": "7x",
+      "chapterId": "7x-c7",
+      "chapterTitle": "第7章 一元一次不等式",
+      "chapterNumber": 7,
+      "chapterOrder": 7,
+      "sectionId": "7x-c7-s2",
+      "sectionTitle": "解一元一次不等式",
+      "sectionNumber": "7.3"
+    },
+    {
+      "id": "kp-ineqset",
+      "name": "一元一次不等式组",
+      "description": "取两个解集的公共部分。",
+      "prereq": [
+        "kp-ineqsolve"
+      ],
+      "grade": 7,
+      "gradeLabel": "七年级下册",
+      "semester": "下",
+      "bookId": "7x",
+      "chapterId": "7x-c7",
+      "chapterTitle": "第7章 一元一次不等式",
+      "chapterNumber": 7,
+      "chapterOrder": 7,
+      "sectionId": "7x-c7-s3",
+      "sectionTitle": "解一元一次不等式组",
+      "sectionNumber": "7.4"
+    },
+    {
+      "id": "kp-tri",
+      "name": "三角形三边关系",
+      "description": "两边之和大于第三边。",
+      "prereq": [
+        "kp-seg"
+      ],
+      "grade": 7,
+      "gradeLabel": "七年级下册",
+      "semester": "下",
+      "bookId": "7x",
+      "chapterId": "7x-c8",
+      "chapterTitle": "第8章 三角形",
+      "chapterNumber": 8,
+      "chapterOrder": 8,
+      "sectionId": "7x-c8-s1",
+      "sectionTitle": "与三角形有关的边和角",
+      "sectionNumber": "8.1"
+    },
+    {
+      "id": "kp-trisum",
+      "name": "内角和与外角",
+      "description": "内角和 180°，外角等于不相邻两内角之和。",
+      "prereq": [
+        "kp-tri",
+        "kp-ang"
+      ],
+      "grade": 7,
+      "gradeLabel": "七年级下册",
+      "semester": "下",
+      "bookId": "7x",
+      "chapterId": "7x-c8",
+      "chapterTitle": "第8章 三角形",
+      "chapterNumber": 8,
+      "chapterOrder": 8,
+      "sectionId": "7x-c8-s1",
+      "sectionTitle": "与三角形有关的边和角",
+      "sectionNumber": "8.1"
+    },
+    {
+      "id": "kp-poly",
+      "name": "多边形内角和",
+      "description": "n 边形内角和 (n-2)×180°，外角和 360°。",
+      "prereq": [
+        "kp-trisum"
+      ],
+      "grade": 7,
+      "gradeLabel": "七年级下册",
+      "semester": "下",
+      "bookId": "7x",
+      "chapterId": "7x-c8",
+      "chapterTitle": "第8章 三角形",
+      "chapterNumber": 8,
+      "chapterOrder": 8,
+      "sectionId": "7x-c8-s2",
+      "sectionTitle": "多边形的内角和与外角和",
+      "sectionNumber": "8.2"
+    },
+    {
+      "id": "kp-tile",
+      "name": "正多边形密铺",
+      "description": "每个内角能整除 360° 才能单独密铺。",
+      "prereq": [
+        "kp-poly"
+      ],
+      "grade": 7,
+      "gradeLabel": "七年级下册",
+      "semester": "下",
+      "bookId": "7x",
+      "chapterId": "7x-c8",
+      "chapterTitle": "第8章 三角形",
+      "chapterNumber": 8,
+      "chapterOrder": 8,
+      "sectionId": "7x-c8-s3",
+      "sectionTitle": "用正多边形铺设地面",
+      "sectionNumber": "8.3"
+    },
+    {
+      "id": "kp-reflect",
+      "name": "轴对称",
+      "description": "对应点到对称轴距离相等。",
+      "prereq": [
+        "kp-plane",
+        "kp-perp"
+      ],
+      "grade": 7,
+      "gradeLabel": "七年级下册",
+      "semester": "下",
+      "bookId": "7x",
+      "chapterId": "7x-c9",
+      "chapterTitle": "第9章 轴对称、平移与旋转",
+      "chapterNumber": 9,
+      "chapterOrder": 9,
+      "sectionId": "7x-c9-s1",
+      "sectionTitle": "轴对称",
+      "sectionNumber": "9.1"
+    },
+    {
+      "id": "kp-trans",
+      "name": "平移",
+      "description": "对应点连线平行且相等。",
+      "prereq": [
+        "kp-plane"
+      ],
+      "grade": 7,
+      "gradeLabel": "七年级下册",
+      "semester": "下",
+      "bookId": "7x",
+      "chapterId": "7x-c9",
+      "chapterTitle": "第9章 轴对称、平移与旋转",
+      "chapterNumber": 9,
+      "chapterOrder": 9,
+      "sectionId": "7x-c9-s2",
+      "sectionTitle": "平移",
+      "sectionNumber": "9.2"
+    },
+    {
+      "id": "kp-rot",
+      "name": "旋转",
+      "description": "由旋转中心、方向和旋转角决定。",
+      "prereq": [
+        "kp-trans"
+      ],
+      "grade": 7,
+      "gradeLabel": "七年级下册",
+      "semester": "下",
+      "bookId": "7x",
+      "chapterId": "7x-c9",
+      "chapterTitle": "第9章 轴对称、平移与旋转",
+      "chapterNumber": 9,
+      "chapterOrder": 9,
+      "sectionId": "7x-c9-s3",
+      "sectionTitle": "旋转",
+      "sectionNumber": "9.3"
+    },
+    {
+      "id": "kp-central",
+      "name": "中心对称",
+      "description": "绕一点旋转 180° 后重合。",
+      "prereq": [
+        "kp-rot"
+      ],
+      "grade": 7,
+      "gradeLabel": "七年级下册",
+      "semester": "下",
+      "bookId": "7x",
+      "chapterId": "7x-c9",
+      "chapterTitle": "第9章 轴对称、平移与旋转",
+      "chapterNumber": 9,
+      "chapterOrder": 9,
+      "sectionId": "7x-c9-s4",
+      "sectionTitle": "中心对称",
+      "sectionNumber": "9.4"
+    },
+    {
+      "id": "kp-congdef",
+      "name": "全等图形",
+      "description": "能够完全重合，对应边、对应角相等。",
+      "prereq": [
+        "kp-reflect",
+        "kp-trans"
+      ],
+      "grade": 7,
+      "gradeLabel": "七年级下册",
+      "semester": "下",
+      "bookId": "7x",
+      "chapterId": "7x-c9",
+      "chapterTitle": "第9章 轴对称、平移与旋转",
+      "chapterNumber": 9,
+      "chapterOrder": 9,
+      "sectionId": "7x-c9-s5",
+      "sectionTitle": "图形的全等",
+      "sectionNumber": "9.5"
+    },
+    {
+      "id": "kp-sqrt",
+      "name": "平方根与算术平方根",
+      "description": "正数有两个平方根；算术平方根非负。",
+      "prereq": [
+        "kp-pow"
+      ],
+      "grade": 8,
+      "gradeLabel": "八年级上册",
+      "semester": "上",
+      "bookId": "8s",
+      "chapterId": "8s-c10",
+      "chapterTitle": "第10章 数的开方",
+      "chapterNumber": 10,
+      "chapterOrder": 10,
+      "sectionId": "8s-c10-s1",
+      "sectionTitle": "平方根和立方根",
+      "sectionNumber": "10.1"
+    },
+    {
+      "id": "kp-cbrt",
+      "name": "立方根",
+      "description": "每个数有一个立方根。",
+      "prereq": [
+        "kp-sqrt"
+      ],
+      "grade": 8,
+      "gradeLabel": "八年级上册",
+      "semester": "上",
+      "bookId": "8s",
+      "chapterId": "8s-c10",
+      "chapterTitle": "第10章 数的开方",
+      "chapterNumber": 10,
+      "chapterOrder": 10,
+      "sectionId": "8s-c10-s1",
+      "sectionTitle": "平方根和立方根",
+      "sectionNumber": "10.1"
+    },
+    {
+      "id": "kp-real",
+      "name": "实数",
+      "description": "有理数和无理数统称实数。",
+      "prereq": [
+        "kp-sqrt",
+        "kp-rat"
+      ],
+      "grade": 8,
+      "gradeLabel": "八年级上册",
+      "semester": "上",
+      "bookId": "8s",
+      "chapterId": "8s-c10",
+      "chapterTitle": "第10章 数的开方",
+      "chapterNumber": 10,
+      "chapterOrder": 10,
+      "sectionId": "8s-c10-s2",
+      "sectionTitle": "实数",
+      "sectionNumber": "10.2"
+    },
+    {
+      "id": "kp-exp",
+      "name": "幂的运算",
+      "description": "同底数幂相乘相除，幂的乘方，积的乘方。",
+      "prereq": [
+        "kp-pow",
+        "kp-mono"
+      ],
+      "grade": 8,
+      "gradeLabel": "八年级上册",
+      "semester": "上",
+      "bookId": "8s",
+      "chapterId": "8s-c11",
+      "chapterTitle": "第11章 整式的乘除",
+      "chapterNumber": 11,
+      "chapterOrder": 11,
+      "sectionId": "8s-c11-s1",
+      "sectionTitle": "幂的运算",
+      "sectionNumber": "11.1"
+    },
+    {
+      "id": "kp-polymul",
+      "name": "整式乘法",
+      "description": "单项式、多项式相乘。",
+      "prereq": [
+        "kp-exp",
+        "kp-paren"
+      ],
+      "grade": 8,
+      "gradeLabel": "八年级上册",
+      "semester": "上",
+      "bookId": "8s",
+      "chapterId": "8s-c11",
+      "chapterTitle": "第11章 整式的乘除",
+      "chapterNumber": 11,
+      "chapterOrder": 11,
+      "sectionId": "8s-c11-s2",
+      "sectionTitle": "整式的乘法",
+      "sectionNumber": "11.2"
+    },
+    {
+      "id": "kp-formula",
+      "name": "平方差与完全平方",
+      "description": "(a+b)(a-b)=a²-b²，(a±b)²=a²±2ab+b²。",
+      "prereq": [
+        "kp-polymul"
+      ],
+      "grade": 8,
+      "gradeLabel": "八年级上册",
+      "semester": "上",
+      "bookId": "8s",
+      "chapterId": "8s-c11",
+      "chapterTitle": "第11章 整式的乘除",
+      "chapterNumber": 11,
+      "chapterOrder": 11,
+      "sectionId": "8s-c11-s3",
+      "sectionTitle": "乘法公式",
+      "sectionNumber": "11.3"
+    },
+    {
+      "id": "kp-polydiv",
+      "name": "整式除法",
+      "description": "单项式除以单项式，多项式除以单项式。",
+      "prereq": [
+        "kp-exp"
+      ],
+      "grade": 8,
+      "gradeLabel": "八年级上册",
+      "semester": "上",
+      "bookId": "8s",
+      "chapterId": "8s-c11",
+      "chapterTitle": "第11章 整式的乘除",
+      "chapterNumber": 11,
+      "chapterOrder": 11,
+      "sectionId": "8s-c11-s4",
+      "sectionTitle": "整式的除法",
+      "sectionNumber": "11.4"
+    },
+    {
+      "id": "kp-factor",
+      "name": "因式分解",
+      "description": "提公因式，用公式分解。",
+      "prereq": [
+        "kp-formula"
+      ],
+      "grade": 8,
+      "gradeLabel": "八年级上册",
+      "semester": "上",
+      "bookId": "8s",
+      "chapterId": "8s-c11",
+      "chapterTitle": "第11章 整式的乘除",
+      "chapterNumber": 11,
+      "chapterOrder": 11,
+      "sectionId": "8s-c11-s5",
+      "sectionTitle": "因式分解",
+      "sectionNumber": "11.5"
+    },
+    {
+      "id": "kp-proof",
+      "name": "命题与证明",
+      "description": "题设、结论，以及证明要写理由。",
+      "prereq": [
+        "kp-congdef"
+      ],
+      "grade": 8,
+      "gradeLabel": "八年级上册",
+      "semester": "上",
+      "bookId": "8s",
+      "chapterId": "8s-c12",
+      "chapterTitle": "第12章 全等三角形",
+      "chapterNumber": 12,
+      "chapterOrder": 12,
+      "sectionId": "8s-c12-s1",
+      "sectionTitle": "命题、定义、定理与证明",
+      "sectionNumber": "12.1"
+    },
+    {
+      "id": "kp-sas",
+      "name": "全等三角形的判定",
+      "description": "SSS、SAS、ASA、AAS 和 HL。",
+      "prereq": [
+        "kp-proof",
+        "kp-trisum"
+      ],
+      "grade": 8,
+      "gradeLabel": "八年级上册",
+      "semester": "上",
+      "bookId": "8s",
+      "chapterId": "8s-c12",
+      "chapterTitle": "第12章 全等三角形",
+      "chapterNumber": 12,
+      "chapterOrder": 12,
+      "sectionId": "8s-c12-s2",
+      "sectionTitle": "三角形全等的判定",
+      "sectionNumber": "12.2"
+    },
+    {
+      "id": "kp-iso",
+      "name": "等腰三角形",
+      "description": "等边对等角，底角相等。",
+      "prereq": [
+        "kp-sas"
+      ],
+      "grade": 8,
+      "gradeLabel": "八年级上册",
+      "semester": "上",
+      "bookId": "8s",
+      "chapterId": "8s-c12",
+      "chapterTitle": "第12章 全等三角形",
+      "chapterNumber": 12,
+      "chapterOrder": 12,
+      "sectionId": "8s-c12-s3",
+      "sectionTitle": "等腰三角形",
+      "sectionNumber": "12.3"
+    },
+    {
+      "id": "kp-perpbi",
+      "name": "垂直平分线与角平分线",
+      "description": "到两端距离相等的点在垂直平分线上。",
+      "prereq": [
+        "kp-iso",
+        "kp-perp"
+      ],
+      "grade": 8,
+      "gradeLabel": "八年级上册",
+      "semester": "上",
+      "bookId": "8s",
+      "chapterId": "8s-c12",
+      "chapterTitle": "第12章 全等三角形",
+      "chapterNumber": 12,
+      "chapterOrder": 12,
+      "sectionId": "8s-c12-s4",
+      "sectionTitle": "逆命题和逆定理",
+      "sectionNumber": "12.4"
+    },
+    {
+      "id": "kp-pyth",
+      "name": "勾股定理",
+      "description": "直角边平方和等于斜边平方。",
+      "prereq": [
+        "kp-sqrt",
+        "kp-tri"
+      ],
+      "grade": 8,
+      "gradeLabel": "八年级上册",
+      "semester": "上",
+      "bookId": "8s",
+      "chapterId": "8s-c13",
+      "chapterTitle": "第13章 勾股定理",
+      "chapterNumber": 13,
+      "chapterOrder": 13,
+      "sectionId": "8s-c13-s1",
+      "sectionTitle": "勾股定理及其逆定理",
+      "sectionNumber": "13.1"
+    },
+    {
+      "id": "kp-pythinv",
+      "name": "勾股定理的逆定理",
+      "description": "若 a²+b²=c²，则 c 的对角是直角。",
+      "prereq": [
+        "kp-pyth"
+      ],
+      "grade": 8,
+      "gradeLabel": "八年级上册",
+      "semester": "上",
+      "bookId": "8s",
+      "chapterId": "8s-c13",
+      "chapterTitle": "第13章 勾股定理",
+      "chapterNumber": 13,
+      "chapterOrder": 13,
+      "sectionId": "8s-c13-s1",
+      "sectionTitle": "勾股定理及其逆定理",
+      "sectionNumber": "13.1"
+    },
+    {
+      "id": "kp-pythapp",
+      "name": "勾股定理的应用",
+      "description": "求距离和高。",
+      "prereq": [
+        "kp-pyth"
+      ],
+      "grade": 8,
+      "gradeLabel": "八年级上册",
+      "semester": "上",
+      "bookId": "8s",
+      "chapterId": "8s-c13",
+      "chapterTitle": "第13章 勾股定理",
+      "chapterNumber": 13,
+      "chapterOrder": 13,
+      "sectionId": "8s-c13-s2",
+      "sectionTitle": "勾股定理的应用",
+      "sectionNumber": "13.2"
+    },
+    {
+      "id": "kp-survey",
+      "name": "数据的收集",
+      "description": "普查和抽样，一手数据与二手数据。",
+      "prereq": [
+        "kp-p-int"
+      ],
+      "grade": 8,
+      "gradeLabel": "八年级上册",
+      "semester": "上",
+      "bookId": "8s",
+      "chapterId": "8s-c14",
+      "chapterTitle": "第14章 数据的收集与表示",
+      "chapterNumber": 14,
+      "chapterOrder": 14,
+      "sectionId": "8s-c14-s1",
+      "sectionTitle": "数据的收集",
+      "sectionNumber": "14.1"
+    },
+    {
+      "id": "kp-hist",
+      "name": "频数分布",
+      "description": "频数、频率。",
+      "prereq": [
+        "kp-survey"
+      ],
+      "grade": 8,
+      "gradeLabel": "八年级上册",
+      "semester": "上",
+      "bookId": "8s",
+      "chapterId": "8s-c14",
+      "chapterTitle": "第14章 数据的收集与表示",
+      "chapterNumber": 14,
+      "chapterOrder": 14,
+      "sectionId": "8s-c14-s2",
+      "sectionTitle": "数据的表示",
+      "sectionNumber": "14.2"
+    },
+    {
+      "id": "kp-pie",
+      "name": "扇形统计图",
+      "description": "百分比乘 360° 得圆心角。",
+      "prereq": [
+        "kp-hist",
+        "kp-p-percent",
+        "kp-ang"
+      ],
+      "grade": 8,
+      "gradeLabel": "八年级上册",
+      "semester": "上",
+      "bookId": "8s",
+      "chapterId": "8s-c14",
+      "chapterTitle": "第14章 数据的收集与表示",
+      "chapterNumber": 14,
+      "chapterOrder": 14,
+      "sectionId": "8s-c14-s2",
+      "sectionTitle": "数据的表示",
+      "sectionNumber": "14.2"
+    },
+    {
+      "id": "kp-fracdef",
+      "name": "分式及其基本性质",
+      "description": "分母含字母且值不为 0。",
+      "prereq": [
+        "kp-mono",
+        "kp-p-frac"
+      ],
+      "grade": 8,
+      "gradeLabel": "八年级下册",
+      "semester": "下",
+      "bookId": "8x",
+      "chapterId": "8x-c15",
+      "chapterTitle": "第15章 分式",
+      "chapterNumber": 15,
+      "chapterOrder": 15,
+      "sectionId": "8x-c15-s1",
+      "sectionTitle": "分式及其基本性质",
+      "sectionNumber": "15.1"
+    },
+    {
+      "id": "kp-fracmd",
+      "name": "分式的乘除",
+      "description": "约分，除以分式等于乘倒数。",
+      "prereq": [
+        "kp-fracdef",
+        "kp-factor"
+      ],
+      "grade": 8,
+      "gradeLabel": "八年级下册",
+      "semester": "下",
+      "bookId": "8x",
+      "chapterId": "8x-c15",
+      "chapterTitle": "第15章 分式",
+      "chapterNumber": 15,
+      "chapterOrder": 15,
+      "sectionId": "8x-c15-s2",
+      "sectionTitle": "分式的运算",
+      "sectionNumber": "15.2"
+    },
+    {
+      "id": "kp-fracas",
+      "name": "分式的加减",
+      "description": "异分母先通分。",
+      "prereq": [
+        "kp-fracmd"
+      ],
+      "grade": 8,
+      "gradeLabel": "八年级下册",
+      "semester": "下",
+      "bookId": "8x",
+      "chapterId": "8x-c15",
+      "chapterTitle": "第15章 分式",
+      "chapterNumber": 15,
+      "chapterOrder": 15,
+      "sectionId": "8x-c15-s2",
+      "sectionTitle": "分式的运算",
+      "sectionNumber": "15.2"
+    },
+    {
+      "id": "kp-fraceq",
+      "name": "分式方程",
+      "description": "去分母后必须检验增根。",
+      "prereq": [
+        "kp-fracas",
+        "kp-eqsolve"
+      ],
+      "grade": 8,
+      "gradeLabel": "八年级下册",
+      "semester": "下",
+      "bookId": "8x",
+      "chapterId": "8x-c15",
+      "chapterTitle": "第15章 分式",
+      "chapterNumber": 15,
+      "chapterOrder": 15,
+      "sectionId": "8x-c15-s3",
+      "sectionTitle": "可化为一元一次方程的分式方程",
+      "sectionNumber": "15.3"
+    },
+    {
+      "id": "kp-negexp",
+      "name": "零指数幂与负整数指数幂",
+      "description": "a⁰=1（a≠0），a⁻ⁿ=1/aⁿ。",
+      "prereq": [
+        "kp-exp"
+      ],
+      "grade": 8,
+      "gradeLabel": "八年级下册",
+      "semester": "下",
+      "bookId": "8x",
+      "chapterId": "8x-c15",
+      "chapterTitle": "第15章 分式",
+      "chapterNumber": 15,
+      "chapterOrder": 15,
+      "sectionId": "8x-c15-s4",
+      "sectionTitle": "零指数幂与负整数指数幂",
+      "sectionNumber": "15.4"
+    },
+    {
+      "id": "kp-sci",
+      "name": "科学记数法",
+      "description": "a×10ⁿ，1≤|a|<10。",
+      "prereq": [
+        "kp-negexp",
+        "kp-pow"
+      ],
+      "grade": 8,
+      "gradeLabel": "八年级下册",
+      "semester": "下",
+      "bookId": "8x",
+      "chapterId": "8x-c15",
+      "chapterTitle": "第15章 分式",
+      "chapterNumber": 15,
+      "chapterOrder": 15,
+      "sectionId": "8x-c15-s4",
+      "sectionTitle": "零指数幂与负整数指数幂",
+      "sectionNumber": "15.4"
+    },
+    {
+      "id": "kp-func",
+      "name": "变量与函数",
+      "description": "每个自变量对应唯一函数值。",
+      "prereq": [
+        "kp-alg"
+      ],
+      "grade": 8,
+      "gradeLabel": "八年级下册",
+      "semester": "下",
+      "bookId": "8x",
+      "chapterId": "8x-c16",
+      "chapterTitle": "第16章 函数及其图象",
+      "chapterNumber": 16,
+      "chapterOrder": 16,
+      "sectionId": "8x-c16-s1",
+      "sectionTitle": "变量与函数",
+      "sectionNumber": "16.1"
+    },
+    {
+      "id": "kp-coord",
+      "name": "平面直角坐标系",
+      "description": "用坐标表示点。",
+      "prereq": [
+        "kp-axis",
+        "kp-func"
+      ],
+      "grade": 8,
+      "gradeLabel": "八年级下册",
+      "semester": "下",
+      "bookId": "8x",
+      "chapterId": "8x-c16",
+      "chapterTitle": "第16章 函数及其图象",
+      "chapterNumber": 16,
+      "chapterOrder": 16,
+      "sectionId": "8x-c16-s2",
+      "sectionTitle": "函数的图象",
+      "sectionNumber": "16.2"
+    },
+    {
+      "id": "kp-linear",
+      "name": "一次函数的图象与性质",
+      "description": "y=kx+b（k≠0），k 决定增减。",
+      "prereq": [
+        "kp-coord",
+        "kp-eqsolve"
+      ],
+      "grade": 8,
+      "gradeLabel": "八年级下册",
+      "semester": "下",
+      "bookId": "8x",
+      "chapterId": "8x-c16",
+      "chapterTitle": "第16章 函数及其图象",
+      "chapterNumber": 16,
+      "chapterOrder": 16,
+      "sectionId": "8x-c16-s3",
+      "sectionTitle": "一次函数",
+      "sectionNumber": "16.3"
+    },
+    {
+      "id": "kp-lineareq",
+      "name": "待定系数法",
+      "description": "两点确定 k 和 b。",
+      "prereq": [
+        "kp-linear",
+        "kp-syssolve"
+      ],
+      "grade": 8,
+      "gradeLabel": "八年级下册",
+      "semester": "下",
+      "bookId": "8x",
+      "chapterId": "8x-c16",
+      "chapterTitle": "第16章 函数及其图象",
+      "chapterNumber": 16,
+      "chapterOrder": 16,
+      "sectionId": "8x-c16-s3",
+      "sectionTitle": "一次函数",
+      "sectionNumber": "16.3"
+    },
+    {
+      "id": "kp-inv",
+      "name": "反比例函数",
+      "description": "y=k/x（k≠0）。",
+      "prereq": [
+        "kp-coord",
+        "kp-fracdef"
+      ],
+      "grade": 8,
+      "gradeLabel": "八年级下册",
+      "semester": "下",
+      "bookId": "8x",
+      "chapterId": "8x-c16",
+      "chapterTitle": "第16章 函数及其图象",
+      "chapterNumber": 16,
+      "chapterOrder": 16,
+      "sectionId": "8x-c16-s4",
+      "sectionTitle": "反比例函数",
+      "sectionNumber": "16.4"
+    },
+    {
+      "id": "kp-funcapp",
+      "name": "函数与方程",
+      "description": "y=kx+b 与一元一次方程可以互化。",
+      "prereq": [
+        "kp-linear",
+        "kp-ineqsolve"
+      ],
+      "grade": 8,
+      "gradeLabel": "八年级下册",
+      "semester": "下",
+      "bookId": "8x",
+      "chapterId": "8x-c16",
+      "chapterTitle": "第16章 函数及其图象",
+      "chapterNumber": 16,
+      "chapterOrder": 16,
+      "sectionId": "8x-c16-s5",
+      "sectionTitle": "实践与探索",
+      "sectionNumber": "16.5"
+    },
+    {
+      "id": "kp-parap",
+      "name": "平行四边形的性质",
+      "description": "对边相等，对角相等，邻角互补。",
+      "prereq": [
+        "kp-parp",
+        "kp-sas"
+      ],
+      "grade": 8,
+      "gradeLabel": "八年级下册",
+      "semester": "下",
+      "bookId": "8x",
+      "chapterId": "8x-c17",
+      "chapterTitle": "第17章 平行四边形",
+      "chapterNumber": 17,
+      "chapterOrder": 17,
+      "sectionId": "8x-c17-s1",
+      "sectionTitle": "平行四边形的性质",
+      "sectionNumber": "17.1"
+    },
+    {
+      "id": "kp-paraj",
+      "name": "平行四边形的判定",
+      "description": "两组对边分别相等，或一组对边平行且相等。",
+      "prereq": [
+        "kp-parap"
+      ],
+      "grade": 8,
+      "gradeLabel": "八年级下册",
+      "semester": "下",
+      "bookId": "8x",
+      "chapterId": "8x-c17",
+      "chapterTitle": "第17章 平行四边形",
+      "chapterNumber": 17,
+      "chapterOrder": 17,
+      "sectionId": "8x-c17-s2",
+      "sectionTitle": "平行四边形的判定",
+      "sectionNumber": "17.2"
+    },
+    {
+      "id": "kp-rectg",
+      "name": "矩形",
+      "description": "有一个直角的平行四边形；对角线相等。",
+      "prereq": [
+        "kp-paraj",
+        "kp-pyth"
+      ],
+      "grade": 8,
+      "gradeLabel": "八年级下册",
+      "semester": "下",
+      "bookId": "8x",
+      "chapterId": "8x-c18",
+      "chapterTitle": "第18章 矩形、菱形与正方形",
+      "chapterNumber": 18,
+      "chapterOrder": 18,
+      "sectionId": "8x-c18-s1",
+      "sectionTitle": "矩形",
+      "sectionNumber": "18.1"
+    },
+    {
+      "id": "kp-rhomb",
+      "name": "菱形",
+      "description": "一组邻边相等的平行四边形；对角线互相垂直。",
+      "prereq": [
+        "kp-paraj"
+      ],
+      "grade": 8,
+      "gradeLabel": "八年级下册",
+      "semester": "下",
+      "bookId": "8x",
+      "chapterId": "8x-c18",
+      "chapterTitle": "第18章 矩形、菱形与正方形",
+      "chapterNumber": 18,
+      "chapterOrder": 18,
+      "sectionId": "8x-c18-s2",
+      "sectionTitle": "菱形",
+      "sectionNumber": "18.2"
+    },
+    {
+      "id": "kp-sq",
+      "name": "正方形",
+      "description": "既是矩形又是菱形。",
+      "prereq": [
+        "kp-rectg",
+        "kp-rhomb"
+      ],
+      "grade": 8,
+      "gradeLabel": "八年级下册",
+      "semester": "下",
+      "bookId": "8x",
+      "chapterId": "8x-c18",
+      "chapterTitle": "第18章 矩形、菱形与正方形",
+      "chapterNumber": 18,
+      "chapterOrder": 18,
+      "sectionId": "8x-c18-s3",
+      "sectionTitle": "正方形",
+      "sectionNumber": "18.3"
+    },
+    {
+      "id": "kp-mean",
+      "name": "平均数与加权平均数",
+      "description": "普通平均数和按权重计算。",
+      "prereq": [
+        "kp-p-dec",
+        "kp-hist"
+      ],
+      "grade": 8,
+      "gradeLabel": "八年级下册",
+      "semester": "下",
+      "bookId": "8x",
+      "chapterId": "8x-c19",
+      "chapterTitle": "第19章 数据的分析",
+      "chapterNumber": 19,
+      "chapterOrder": 19,
+      "sectionId": "8x-c19-s1",
+      "sectionTitle": "数据的集中趋势",
+      "sectionNumber": "19.1"
+    },
+    {
+      "id": "kp-median",
+      "name": "中位数与众数",
+      "description": "排序后的中间值，以及出现最多的数。",
+      "prereq": [
+        "kp-mean"
+      ],
+      "grade": 8,
+      "gradeLabel": "八年级下册",
+      "semester": "下",
+      "bookId": "8x",
+      "chapterId": "8x-c19",
+      "chapterTitle": "第19章 数据的分析",
+      "chapterNumber": 19,
+      "chapterOrder": 19,
+      "sectionId": "8x-c19-s1",
+      "sectionTitle": "数据的集中趋势",
+      "sectionNumber": "19.1"
+    },
+    {
+      "id": "kp-var",
+      "name": "方差",
+      "description": "偏差平方的平均数，刻画波动。",
+      "prereq": [
+        "kp-mean"
+      ],
+      "grade": 8,
+      "gradeLabel": "八年级下册",
+      "semester": "下",
+      "bookId": "8x",
+      "chapterId": "8x-c19",
+      "chapterTitle": "第19章 数据的分析",
+      "chapterNumber": 19,
+      "chapterOrder": 19,
+      "sectionId": "8x-c19-s2",
+      "sectionTitle": "数据的离散程度",
+      "sectionNumber": "19.2"
+    },
+    {
+      "id": "kp-box",
+      "name": "箱线图",
+      "description": "最小值、下四分位数、中位数、上四分位数、最大值。",
+      "prereq": [
+        "kp-median"
+      ],
+      "grade": 8,
+      "gradeLabel": "八年级下册",
+      "semester": "下",
+      "bookId": "8x",
+      "chapterId": "8x-c19",
+      "chapterTitle": "第19章 数据的分析",
+      "chapterNumber": 19,
+      "chapterOrder": 19,
+      "sectionId": "8x-c19-s3",
+      "sectionTitle": "借助箱线图描述数据的分布",
+      "sectionNumber": "19.3"
+    },
+    {
+      "id": "kp-rad",
+      "name": "二次根式",
+      "description": "√a（a≥0）非负。",
+      "prereq": [
+        "kp-sqrt",
+        "kp-real"
+      ],
+      "grade": 9,
+      "gradeLabel": "九年级上册",
+      "semester": "上",
+      "bookId": "9s",
+      "chapterId": "9s-c20",
+      "chapterTitle": "第20章 二次根式",
+      "chapterNumber": 20,
+      "chapterOrder": 20,
+      "sectionId": "9s-c20-s1",
+      "sectionTitle": "认识二次根式",
+      "sectionNumber": "20.1"
+    },
+    {
+      "id": "kp-radmd",
+      "name": "二次根式的乘除",
+      "description": "√a·√b=√(ab)，并化成最简二次根式。",
+      "prereq": [
+        "kp-rad"
+      ],
+      "grade": 9,
+      "gradeLabel": "九年级上册",
+      "semester": "上",
+      "bookId": "9s",
+      "chapterId": "9s-c20",
+      "chapterTitle": "第20章 二次根式",
+      "chapterNumber": 20,
+      "chapterOrder": 20,
+      "sectionId": "9s-c20-s2",
+      "sectionTitle": "二次根式的乘除",
+      "sectionNumber": "20.2"
+    },
+    {
+      "id": "kp-radas",
+      "name": "二次根式的加减",
+      "description": "先化简，再合并同类二次根式。",
+      "prereq": [
+        "kp-radmd",
+        "kp-like"
+      ],
+      "grade": 9,
+      "gradeLabel": "九年级上册",
+      "semester": "上",
+      "bookId": "9s",
+      "chapterId": "9s-c20",
+      "chapterTitle": "第20章 二次根式",
+      "chapterNumber": 20,
+      "chapterOrder": 20,
+      "sectionId": "9s-c20-s3",
+      "sectionTitle": "二次根式的加减",
+      "sectionNumber": "20.3"
+    },
+    {
+      "id": "kp-quad",
+      "name": "一元二次方程",
+      "description": "ax²+bx+c=0（a≠0）。",
+      "prereq": [
+        "kp-eqsolve",
+        "kp-factor"
+      ],
+      "grade": 9,
+      "gradeLabel": "九年级上册",
+      "semester": "上",
+      "bookId": "9s",
+      "chapterId": "9s-c21",
+      "chapterTitle": "第21章 一元二次方程",
+      "chapterNumber": 21,
+      "chapterOrder": 21,
+      "sectionId": "9s-c21-s1",
+      "sectionTitle": "认识一元二次方程",
+      "sectionNumber": "21.1"
+    },
+    {
+      "id": "kp-quadsolve",
+      "name": "一元二次方程的解法",
+      "description": "开平方法、因式分解、配方和公式法。",
+      "prereq": [
+        "kp-quad",
+        "kp-formula",
+        "kp-sqrt"
+      ],
+      "grade": 9,
+      "gradeLabel": "九年级上册",
+      "semester": "上",
+      "bookId": "9s",
+      "chapterId": "9s-c21",
+      "chapterTitle": "第21章 一元二次方程",
+      "chapterNumber": 21,
+      "chapterOrder": 21,
+      "sectionId": "9s-c21-s2",
+      "sectionTitle": "一元二次方程的解法",
+      "sectionNumber": "21.2"
+    },
+    {
+      "id": "kp-disc",
+      "name": "根的判别式",
+      "description": "Δ=b²-4ac 决定实根个数。",
+      "prereq": [
+        "kp-quadsolve"
+      ],
+      "grade": 9,
+      "gradeLabel": "九年级上册",
+      "semester": "上",
+      "bookId": "9s",
+      "chapterId": "9s-c21",
+      "chapterTitle": "第21章 一元二次方程",
+      "chapterNumber": 21,
+      "chapterOrder": 21,
+      "sectionId": "9s-c21-s2",
+      "sectionTitle": "一元二次方程的解法",
+      "sectionNumber": "21.2"
+    },
+    {
+      "id": "kp-vieta",
+      "name": "根与系数的关系",
+      "description": "x₁+x₂=-b/a，x₁x₂=c/a。",
+      "prereq": [
+        "kp-disc"
+      ],
+      "grade": 9,
+      "gradeLabel": "九年级上册",
+      "semester": "上",
+      "bookId": "9s",
+      "chapterId": "9s-c21",
+      "chapterTitle": "第21章 一元二次方程",
+      "chapterNumber": 21,
+      "chapterOrder": 21,
+      "sectionId": "9s-c21-s2",
+      "sectionTitle": "一元二次方程的解法",
+      "sectionNumber": "21.2"
+    },
+    {
+      "id": "kp-quadapp",
+      "name": "一元二次方程的应用",
+      "description": "面积、增长率，并检验实际意义。",
+      "prereq": [
+        "kp-quadsolve"
+      ],
+      "grade": 9,
+      "gradeLabel": "九年级上册",
+      "semester": "上",
+      "bookId": "9s",
+      "chapterId": "9s-c21",
+      "chapterTitle": "第21章 一元二次方程",
+      "chapterNumber": 21,
+      "chapterOrder": 21,
+      "sectionId": "9s-c21-s3",
+      "sectionTitle": "实践与探索",
+      "sectionNumber": "21.3"
+    },
+    {
+      "id": "kp-propseg",
+      "name": "成比例线段",
+      "description": "四条线段成比例。",
+      "prereq": [
+        "kp-p-ratio",
+        "kp-parp"
+      ],
+      "grade": 9,
+      "gradeLabel": "九年级上册",
+      "semester": "上",
+      "bookId": "9s",
+      "chapterId": "9s-c22",
+      "chapterTitle": "第22章 图形的相似",
+      "chapterNumber": 22,
+      "chapterOrder": 22,
+      "sectionId": "9s-c22-s1",
+      "sectionTitle": "成比例线段",
+      "sectionNumber": "22.1"
+    },
+    {
+      "id": "kp-simfig",
+      "name": "相似图形",
+      "description": "形状相同，对应角相等，对应边成比例。",
+      "prereq": [
+        "kp-propseg"
+      ],
+      "grade": 9,
+      "gradeLabel": "九年级上册",
+      "semester": "上",
+      "bookId": "9s",
+      "chapterId": "9s-c22",
+      "chapterTitle": "第22章 图形的相似",
+      "chapterNumber": 22,
+      "chapterOrder": 22,
+      "sectionId": "9s-c22-s2",
+      "sectionTitle": "相似图形",
+      "sectionNumber": "22.2"
+    },
+    {
+      "id": "kp-sim",
+      "name": "相似三角形的判定",
+      "description": "两角相等即可判定相似。",
+      "prereq": [
+        "kp-simfig",
+        "kp-sas"
+      ],
+      "grade": 9,
+      "gradeLabel": "九年级上册",
+      "semester": "上",
+      "bookId": "9s",
+      "chapterId": "9s-c22",
+      "chapterTitle": "第22章 图形的相似",
+      "chapterNumber": 22,
+      "chapterOrder": 22,
+      "sectionId": "9s-c22-s3",
+      "sectionTitle": "相似三角形",
+      "sectionNumber": "22.3"
+    },
+    {
+      "id": "kp-simprop",
+      "name": "相似性质与中位线",
+      "description": "对应边成比例；中位线平行于第三边且等于一半。",
+      "prereq": [
+        "kp-sim"
+      ],
+      "grade": 9,
+      "gradeLabel": "九年级上册",
+      "semester": "上",
+      "bookId": "9s",
+      "chapterId": "9s-c22",
+      "chapterTitle": "第22章 图形的相似",
+      "chapterNumber": 22,
+      "chapterOrder": 22,
+      "sectionId": "9s-c22-s3",
+      "sectionTitle": "相似三角形",
+      "sectionNumber": "22.3"
+    },
+    {
+      "id": "kp-hom",
+      "name": "位似",
+      "description": "对应点连线交于一点的相似。",
+      "prereq": [
+        "kp-simprop",
+        "kp-coord"
+      ],
+      "grade": 9,
+      "gradeLabel": "九年级上册",
+      "semester": "上",
+      "bookId": "9s",
+      "chapterId": "9s-c22",
+      "chapterTitle": "第22章 图形的相似",
+      "chapterNumber": 22,
+      "chapterOrder": 22,
+      "sectionId": "9s-c22-s4",
+      "sectionTitle": "位似图形",
+      "sectionNumber": "22.4"
+    },
+    {
+      "id": "kp-coordfig",
+      "name": "图形变换与坐标",
+      "description": "平移、对称在坐标系中的坐标变化。",
+      "prereq": [
+        "kp-hom",
+        "kp-trans"
+      ],
+      "grade": 9,
+      "gradeLabel": "九年级上册",
+      "semester": "上",
+      "bookId": "9s",
+      "chapterId": "9s-c22",
+      "chapterTitle": "第22章 图形的相似",
+      "chapterNumber": 22,
+      "chapterOrder": 22,
+      "sectionId": "9s-c22-s5",
+      "sectionTitle": "图形与坐标",
+      "sectionNumber": "22.5"
+    },
+    {
+      "id": "kp-rtprop",
+      "name": "直角三角形的性质",
+      "description": "两锐角互余；斜边上的中线等于斜边的一半。",
+      "prereq": [
+        "kp-trisum",
+        "kp-pyth"
+      ],
+      "grade": 9,
+      "gradeLabel": "九年级上册",
+      "semester": "上",
+      "bookId": "9s",
+      "chapterId": "9s-c23",
+      "chapterTitle": "第23章 解直角三角形",
+      "chapterNumber": 23,
+      "chapterOrder": 23,
+      "sectionId": "9s-c23-s1",
+      "sectionTitle": "直角三角形的性质",
+      "sectionNumber": "23.2"
+    },
+    {
+      "id": "kp-trig",
+      "name": "锐角三角函数",
+      "description": "正弦、余弦、正切是边的比。",
+      "prereq": [
+        "kp-rtprop",
+        "kp-p-ratio"
+      ],
+      "grade": 9,
+      "gradeLabel": "九年级上册",
+      "semester": "上",
+      "bookId": "9s",
+      "chapterId": "9s-c23",
+      "chapterTitle": "第23章 解直角三角形",
+      "chapterNumber": 23,
+      "chapterOrder": 23,
+      "sectionId": "9s-c23-s2",
+      "sectionTitle": "锐角三角函数",
+      "sectionNumber": "23.3"
+    },
+    {
+      "id": "kp-trigsp",
+      "name": "特殊角的三角函数",
+      "description": "30°、45°、60° 的三角函数值。",
+      "prereq": [
+        "kp-trig"
+      ],
+      "grade": 9,
+      "gradeLabel": "九年级上册",
+      "semester": "上",
+      "bookId": "9s",
+      "chapterId": "9s-c23",
+      "chapterTitle": "第23章 解直角三角形",
+      "chapterNumber": 23,
+      "chapterOrder": 23,
+      "sectionId": "9s-c23-s2",
+      "sectionTitle": "锐角三角函数",
+      "sectionNumber": "23.3"
+    },
+    {
+      "id": "kp-rtsolve",
+      "name": "解直角三角形",
+      "description": "由一边一角或两边求出其余元素。",
+      "prereq": [
+        "kp-trigsp"
+      ],
+      "grade": 9,
+      "gradeLabel": "九年级上册",
+      "semester": "上",
+      "bookId": "9s",
+      "chapterId": "9s-c23",
+      "chapterTitle": "第23章 解直角三角形",
+      "chapterNumber": 23,
+      "chapterOrder": 23,
+      "sectionId": "9s-c23-s3",
+      "sectionTitle": "解直角三角形",
+      "sectionNumber": "23.4"
+    },
+    {
+      "id": "kp-rand",
+      "name": "随机事件",
+      "description": "必然事件、不可能事件和随机事件。",
+      "prereq": [
+        "kp-survey"
+      ],
+      "grade": 9,
+      "gradeLabel": "九年级上册",
+      "semester": "上",
+      "bookId": "9s",
+      "chapterId": "9s-c24",
+      "chapterTitle": "第24章 随机事件及其概率",
+      "chapterNumber": 24,
+      "chapterOrder": 24,
+      "sectionId": "9s-c24-s1",
+      "sectionTitle": "在重复试验中观察随机现象",
+      "sectionNumber": "24.1"
+    },
+    {
+      "id": "kp-prob",
+      "name": "频率与概率",
+      "description": "大量重复时频率稳定在概率附近。",
+      "prereq": [
+        "kp-rand",
+        "kp-p-frac"
+      ],
+      "grade": 9,
+      "gradeLabel": "九年级上册",
+      "semester": "上",
+      "bookId": "9s",
+      "chapterId": "9s-c24",
+      "chapterTitle": "第24章 随机事件及其概率",
+      "chapterNumber": 24,
+      "chapterOrder": 24,
+      "sectionId": "9s-c24-s2",
+      "sectionTitle": "随机事件的概率",
+      "sectionNumber": "24.2"
+    },
+    {
+      "id": "kp-classic",
+      "name": "古典概型",
+      "description": "机会均等时，概率等于所求结果数除以全部结果数。",
+      "prereq": [
+        "kp-prob"
+      ],
+      "grade": 9,
+      "gradeLabel": "九年级上册",
+      "semester": "上",
+      "bookId": "9s",
+      "chapterId": "9s-c24",
+      "chapterTitle": "第24章 随机事件及其概率",
+      "chapterNumber": 24,
+      "chapterOrder": 24,
+      "sectionId": "9s-c24-s2",
+      "sectionTitle": "随机事件的概率",
+      "sectionNumber": "24.2"
+    },
+    {
+      "id": "kp-qf",
+      "name": "二次函数的概念",
+      "description": "y=ax²+bx+c（a≠0）。",
+      "prereq": [
+        "kp-linear",
+        "kp-quad"
+      ],
+      "grade": 9,
+      "gradeLabel": "九年级下册",
+      "semester": "下",
+      "bookId": "9x",
+      "chapterId": "9x-c25",
+      "chapterTitle": "第25章 二次函数",
+      "chapterNumber": 25,
+      "chapterOrder": 25,
+      "sectionId": "9x-c25-s1",
+      "sectionTitle": "二次函数",
+      "sectionNumber": "25.1"
+    },
+    {
+      "id": "kp-qfgraph",
+      "name": "抛物线的图象与性质",
+      "description": "开口、对称轴和顶点。",
+      "prereq": [
+        "kp-qf"
+      ],
+      "grade": 9,
+      "gradeLabel": "九年级下册",
+      "semester": "下",
+      "bookId": "9x",
+      "chapterId": "9x-c25",
+      "chapterTitle": "第25章 二次函数",
+      "chapterNumber": 25,
+      "chapterOrder": 25,
+      "sectionId": "9x-c25-s2",
+      "sectionTitle": "二次函数的图象与性质",
+      "sectionNumber": "25.2"
+    },
+    {
+      "id": "kp-qfexpr",
+      "name": "求二次函数的表达式",
+      "description": "待定系数法。",
+      "prereq": [
+        "kp-qfgraph",
+        "kp-lineareq"
+      ],
+      "grade": 9,
+      "gradeLabel": "九年级下册",
+      "semester": "下",
+      "bookId": "9x",
+      "chapterId": "9x-c25",
+      "chapterTitle": "第25章 二次函数",
+      "chapterNumber": 25,
+      "chapterOrder": 25,
+      "sectionId": "9x-c25-s2",
+      "sectionTitle": "二次函数的图象与性质",
+      "sectionNumber": "25.2"
+    },
+    {
+      "id": "kp-qfapp",
+      "name": "二次函数的应用",
+      "description": "用顶点求最大值或最小值。",
+      "prereq": [
+        "kp-qfexpr",
+        "kp-quadapp"
+      ],
+      "grade": 9,
+      "gradeLabel": "九年级下册",
+      "semester": "下",
+      "bookId": "9x",
+      "chapterId": "9x-c25",
+      "chapterTitle": "第25章 二次函数",
+      "chapterNumber": 25,
+      "chapterOrder": 25,
+      "sectionId": "9x-c25-s3",
+      "sectionTitle": "实践与探索",
+      "sectionNumber": "25.3"
+    },
+    {
+      "id": "kp-circle",
+      "name": "圆的基本性质",
+      "description": "圆心、半径、弦和直径。",
+      "prereq": [
+        "kp-p-circle",
+        "kp-iso"
+      ],
+      "grade": 9,
+      "gradeLabel": "九年级下册",
+      "semester": "下",
+      "bookId": "9x",
+      "chapterId": "9x-c26",
+      "chapterTitle": "第26章 圆",
+      "chapterNumber": 26,
+      "chapterOrder": 26,
+      "sectionId": "9x-c26-s1",
+      "sectionTitle": "圆的认识",
+      "sectionNumber": "26.1"
+    },
+    {
+      "id": "kp-insc",
+      "name": "圆周角",
+      "description": "圆周角等于同弧圆心角的一半；直径所对圆周角是 90°。",
+      "prereq": [
+        "kp-circle",
+        "kp-trisum"
+      ],
+      "grade": 9,
+      "gradeLabel": "九年级下册",
+      "semester": "下",
+      "bookId": "9x",
+      "chapterId": "9x-c26",
+      "chapterTitle": "第26章 圆",
+      "chapterNumber": 26,
+      "chapterOrder": 26,
+      "sectionId": "9x-c26-s1",
+      "sectionTitle": "圆的认识",
+      "sectionNumber": "26.1"
+    },
+    {
+      "id": "kp-tan",
+      "name": "直线与圆、切线",
+      "description": "距离 d 与半径 r 比较；切线垂直于半径。",
+      "prereq": [
+        "kp-circle",
+        "kp-perp"
+      ],
+      "grade": 9,
+      "gradeLabel": "九年级下册",
+      "semester": "下",
+      "bookId": "9x",
+      "chapterId": "9x-c26",
+      "chapterTitle": "第26章 圆",
+      "chapterNumber": 26,
+      "chapterOrder": 26,
+      "sectionId": "9x-c26-s2",
+      "sectionTitle": "与圆有关的位置关系",
+      "sectionNumber": "26.2"
+    },
+    {
+      "id": "kp-arc",
+      "name": "弧长与扇形面积",
+      "description": "弧长 nπr/180，扇形面积 nπr²/360。",
+      "prereq": [
+        "kp-circle"
+      ],
+      "grade": 9,
+      "gradeLabel": "九年级下册",
+      "semester": "下",
+      "bookId": "9x",
+      "chapterId": "9x-c26",
+      "chapterTitle": "第26章 圆",
+      "chapterNumber": 26,
+      "chapterOrder": 26,
+      "sectionId": "9x-c26-s3",
+      "sectionTitle": "圆中的计算问题",
+      "sectionNumber": "26.3"
+    },
+    {
+      "id": "kp-regpoly",
+      "name": "正多边形与圆",
+      "description": "中心角是 360°/n。",
+      "prereq": [
+        "kp-arc",
+        "kp-poly"
+      ],
+      "grade": 9,
+      "gradeLabel": "九年级下册",
+      "semester": "下",
+      "bookId": "9x",
+      "chapterId": "9x-c26",
+      "chapterTitle": "第26章 圆",
+      "chapterNumber": 26,
+      "chapterOrder": 26,
+      "sectionId": "9x-c26-s4",
+      "sectionTitle": "正多边形和圆",
+      "sectionNumber": "26.4"
+    },
+    {
+      "id": "kp-sample",
+      "name": "抽样调查",
+      "description": "样本要有代表性。",
+      "prereq": [
+        "kp-survey"
+      ],
+      "grade": 9,
+      "gradeLabel": "九年级下册",
+      "semester": "下",
+      "bookId": "9x",
+      "chapterId": "9x-c27",
+      "chapterTitle": "第27章 样本与总体",
+      "chapterNumber": 27,
+      "chapterOrder": 27,
+      "sectionId": "9x-c27-s1",
+      "sectionTitle": "抽样调查的意义",
+      "sectionNumber": "27.1"
+    },
+    {
+      "id": "kp-infer",
+      "name": "用样本估计总体",
+      "description": "用样本平均数、方差估计总体。",
+      "prereq": [
+        "kp-sample",
+        "kp-mean",
+        "kp-var"
+      ],
+      "grade": 9,
+      "gradeLabel": "九年级下册",
+      "semester": "下",
+      "bookId": "9x",
+      "chapterId": "9x-c27",
+      "chapterTitle": "第27章 样本与总体",
+      "chapterNumber": 27,
+      "chapterOrder": 27,
+      "sectionId": "9x-c27-s2",
+      "sectionTitle": "用样本估计总体",
+      "sectionNumber": "27.2"
+    },
+    {
+      "id": "kp-decide",
+      "name": "用统计做决策",
+      "description": "同时看平均数和方差，并警惕误导性统计图。",
+      "prereq": [
+        "kp-infer"
+      ],
+      "grade": 9,
+      "gradeLabel": "九年级下册",
+      "semester": "下",
+      "bookId": "9x",
+      "chapterId": "9x-c27",
+      "chapterTitle": "第27章 样本与总体",
+      "chapterNumber": 27,
+      "chapterOrder": 27,
+      "sectionId": "9x-c27-s3",
+      "sectionTitle": "借助调查作决策",
+      "sectionNumber": "27.3"
+    }
+  ],
+  "editionNotes": [
+    {
+      "bookId": "7s",
+      "title": "七年级上册",
+      "edition": "华东师大版（2024秋，2022课标）",
+      "note": "依据华东师大出版社电子版目录，以及李文革《七年级上册修订前后内容对比》。共 4 章。"
+    },
+    {
+      "bookId": "7x",
+      "title": "七年级下册",
+      "edition": "华东师大版（2024/2025，2022课标）",
+      "note": "与七上连续编号：第 5–9 章为一元一次方程、一次方程组、一元一次不等式、三角形、轴对称平移与旋转。"
+    },
+    {
+      "bookId": "8s",
+      "title": "八年级上册",
+      "edition": "华东师大版（2024，2022课标）",
+      "note": "第 10–14 章。李文革文中称勾股定理为八年级上册第 13 章。"
+    },
+    {
+      "bookId": "8x",
+      "title": "八年级下册",
+      "edition": "华东师大版（2024审定）",
+      "note": "按带页码目录：第 15 章分式至第 19 章数据的分析（含箱线图）。"
+    },
+    {
+      "bookId": "9s",
+      "title": "九年级上册",
+      "edition": "华东师大版（2026秋）",
+      "note": "公开目录为第 20–24 章。中位线未单列成节，按 2022 课标放在相似性质中。"
+    },
+    {
+      "bookId": "9x",
+      "title": "九年级下册",
+      "edition": "现行华师大版内容，章号顺延",
+      "note": "截至 2026 年 11 月，未见与九上连续编号的九下正式目录。内容采用现行华师大版二次函数、圆、样本与总体，章号顺延为第 25–27 章。学校用书若仍是第 26–28 章，内容对应，章号以课本为准。"
+    }
+  ]
+}
