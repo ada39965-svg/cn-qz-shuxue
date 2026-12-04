@@ -251,7 +251,7 @@ function scopeOf(form, stu) {
   if (mode === "section") {
     const section = state.data.sections.find((s) => s.id === form.section.value);
     const kpIds = state.data.kps.filter((k) => k.sectionId === section.id);
-    if (!questionsFor(kpIds.map((k) => k.id)).length) return { empty: "这一节的题目还在补充。当前可以完整使用小学基础、七年级和八年级上册。" };
+    if (!questionsFor(kpIds.map((k) => k.id)).length) return { empty: "这一节的题目还在补充。当前可以完整使用小学基础、七年级和八年级。" };
     return { title: `${book.gradeLabel} ${section.number} ${section.title}`, kpIds, chapterIds: [form.chapter.value] };
   }
   if (mode === "unit") chapters = chapters.filter((c) => c.id === form.chapter.value);
@@ -259,7 +259,7 @@ function scopeOf(form, stu) {
   const label = { midterm: "模拟期中", final: "模拟期末", unit: "单元测" }[mode] || mode;
   if (!kpIds.length) return { empty: "这一册还没有可选章节。" };
   const hasQuestions = questionsFor(kpIds.map((k) => k.id)).length > 0;
-  if (!hasQuestions) return { empty: "这一册的题目还在补充。当前可以完整使用小学基础、七年级和八年级上册。" };
+  if (!hasQuestions) return { empty: "这一册的题目还在补充。当前可以完整使用小学基础、七年级和八年级。" };
   return { title: `${book.gradeLabel} ${label}`, kpIds, chapterIds: chapters.map((c) => c.id) };
 }
 

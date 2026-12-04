@@ -41,7 +41,7 @@ for (const q of questions) {
 for (const kp of curriculum.kps) {
   for (const pid of kp.prereq) if (!kpById[pid]) errors.push(`${kp.id} 前置缺失 ${pid}`);
 }
-const requiredBooks = new Set(["p", "7s", "7x", "8s"]);
+const requiredBooks = new Set(["p", "7s", "7x", "8s", "8x"]);
 for (const kp of curriculum.kps.filter((item) => requiredBooks.has(item.bookId))) {
   const list = byKp.get(kp.id) || [];
   if (list.length < 8) errors.push(`${kp.id} 只有 ${list.length} 题`);
