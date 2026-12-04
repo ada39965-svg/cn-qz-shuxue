@@ -6,5 +6,8 @@
     "generate": "node scripts/generate.js",
     "validate": "node scripts/validate.js",
     "test": "node --test tests/logic.test.js"
+  },
+  "devDependencies": {
+    "puppeteer-core": "^26.0.0"
   }
 }
