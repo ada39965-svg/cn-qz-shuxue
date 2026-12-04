@@ -6,6 +6,9 @@ import { buildG7sGeo } from "./banks/g7s-geo.js";
 import { buildG7x } from "./banks/g7x.js";
 import { buildG7xGeo } from "./banks/g7x-geo.js";
 import { buildG8 } from "./banks/g8.js";
+import { buildG8x } from "./banks/g8x.js";
+import { buildG9s } from "./banks/g9s.js";
+import { buildG9x } from "./banks/g9x.js";
 import { MASTERY_DOC, ERROR_TYPES } from "../js/logic.js";
 
 const curriculum = compileCurriculum();
@@ -30,6 +33,9 @@ if (want("g7x")) {
   buildG7xGeo(curriculum.kpById, add);
 }
 if (want("g8")) buildG8(curriculum.kpById, add);
+if (want("g8x")) buildG8x(curriculum.kpById, add);
+if (want("g9s")) buildG9s(curriculum.kpById, add);
+if (want("g9x")) buildG9x(curriculum.kpById, add);
 
 mkdirSync("data/questions", { recursive: true });
 writeFileSync("data/curriculum.json", JSON.stringify({ ...curriculum, kpById: undefined, editionNotes: EDITION_NOTES }, null, 2));

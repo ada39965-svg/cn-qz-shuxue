@@ -3,8 +3,11 @@
     "questions/p.json",
     "questions/7s.json",
     "questions/7x.json",
-    "questions/8s.json"
+    "questions/8s.json",
+    "questions/8x.json",
+    "questions/9s.json",
+    "questions/9x.json"
   ],
   "kpCount": 131,
-  "questionCount": 693
+  "questionCount": 1179
 }
