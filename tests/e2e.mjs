@@ -61,6 +61,25 @@ try {
   await page.click("[data-testid=begin-exam]");
   await page.waitForSelector("[data-qid]");
 
+  await page.click("[data-action=next]");
+  // 模拟时间流逝，确保不切题时也会触发最后五分钟提醒。
+  await page.$eval("[data-timer]", timer => {
+    const [minutes, seconds] = timer.textContent.split(":").map(Number);
+    const now = Date.now;
+    Date.now = () => now() + (minutes * 60 + seconds - 299) * 1000;
+    window.restoreClock = () => { Date.now = now; };
+  });
+  await page.waitForSelector("[data-timer].low", { timeout: 5000 });
+  await page.evaluate(() => window.restoreClock());
+  let warning;
+  page.once("dialog", async dialog => {
+    warning = dialog.message();
+    await dialog.dismiss();
+  });
+  await page.click("[data-testid=submit-exam]");
+  await page.waitForSelector(".qnav button:first-child.on");
+  if (!warning?.includes("未答")) throw new Error("漏题未提醒");
+
   for (let step = 0; step < 20; step += 1) {
     const kind = await page.evaluate(() => {
       if (document.querySelector("[data-testid=submit-exam]") == null) return "left";
@@ -75,7 +94,8 @@ try {
     if (kind === "multi") await page.click("input[type=checkbox]");
     if (kind === "blank") await page.type("[data-blank]", "1");
     if (kind === "solve") await page.type("[data-solve]", "先列式，再计算。");
-    const label = await page.$eval("button[data-action=next]", (el) => el);
+    const answered = await page.$$eval(".qnav .answered", nodes => nodes.length);
+    if (answered !== step + 1) throw new Error(`答题进度错误：${answered}`);
     const atEnd = await page.evaluate(() => {
       const buttons = [...document.querySelectorAll(".qnav button")];
       const on = buttons.findIndex((b) => b.classList.contains("on"));

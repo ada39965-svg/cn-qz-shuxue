@@ -291,10 +291,11 @@ function examView(id) {
   const item = exam.items[Math.min(index, exam.items.length - 1)];
   const q = state.qById.get(item.qid);
   const remain = Math.max(0, exam.timeMin * 60 - Math.floor((Date.now() - exam.startedAt) / 1000));
+  if (remain === 0) return submitExam(exam);
   shell($(`
     <div class="row no-print">
       <strong>${esc(exam.title)}</strong>
-      <span class="timer ${remain < 300 ? "low" : ""}" data-timer>${formatTime(remain)}</span>
+      <span class="timer ${remain <= 300 ? "low" : ""}" data-timer>${formatTime(remain)}</span>
       <button class="btn secondary" data-action="flag" data-id="${exam.id}">${item.flagged ? "取消标记" : "标记"}</button>
       <button class="btn seal" data-action="submit" data-id="${exam.id}" data-testid="submit-exam">交卷</button>
     </div>
@@ -307,16 +308,33 @@ function examView(id) {
       <button class="btn secondary" data-action="prev" data-id="${exam.id}">上一题</button>
       <button class="btn secondary" data-action="next" data-id="${exam.id}">下一题</button>
     </div>
-    <div class="qnav" style="margin-top:12px">
+    <p class="muted" data-progress aria-live="polite"></p>
+    <div class="qnav">
       ${exam.items.map((it, i) => `<button class="${i === index ? "on" : ""} ${it.flagged ? "flag" : ""}" data-action="goto" data-id="${exam.id}" data-index="${i}">${i + 1}</button>`).join("")}
     </div>
   `));
-  bindAnswer(exam, item, q);
+  const buttons = app.querySelectorAll(".qnav button");
+  const progress = app.querySelector("[data-progress]");
+  function updateProgress() {
+    let count = 0;
+    exam.items.forEach((entry, i) => {
+      const answered = hasAnswer(entry);
+      if (answered) count++;
+      buttons[i].classList.toggle("answered", answered);
+      buttons[i].setAttribute("aria-label", `第 ${i + 1} 题，${answered ? "已答" : "未答"}${entry.flagged ? "，已标记" : ""}`);
+    });
+    progress.textContent = `已答 ${count} / ${exam.items.length} · 未答 ${exam.items.length - count}`;
+  }
+  updateProgress();
+  bindAnswer(exam, item, q, updateProgress);
   clearInterval(state.timer);
   state.timer = setInterval(() => {
     const left = Math.max(0, exam.timeMin * 60 - Math.floor((Date.now() - exam.startedAt) / 1000));
     const el = document.querySelector("[data-timer]");
-    if (el) el.textContent = formatTime(left);
+    if (el) {
+      el.textContent = formatTime(left);
+      el.classList.toggle("low", left <= 300);
+    }
     if (left <= 0) { clearInterval(state.timer); submitExam(exam); }
   }, 1000);
 }
@@ -336,8 +354,12 @@ function answerBox(q, item) {
   if (q.type === "blank") return `<label class="field">答案<input data-blank value="${esc(item.response || "")}" data-testid="blank-input"></label>`;
   return `<label class="field">作答<textarea data-solve>${esc(item.response || "")}</textarea></label>`;
 }
-function bindAnswer(exam, item, q) {
-  const save = () => { persist(); };
+function hasAnswer({ response }) {
+  return Array.isArray(response) ? response.length > 0 : String(response ?? "").trim() !== "";
+}
+
+function bindAnswer(exam, item, q, onChange) {
+  const save = () => { persist(); onChange?.(); };
   if (q.type === "single") {
     app.querySelectorAll("input[name=choice]").forEach((el) => el.onchange = () => { item.response = el.value; save(); });
   } else if (q.type === "multi") {
@@ -624,7 +646,14 @@ app.addEventListener("click", (event) => {
     sessionStorage.setItem(`cursor-${exam.id}`, String(Math.max(0, Math.min(exam.items.length - 1, index))));
     render();
   }
-  if (action === "submit" && exam) submitExam(exam);
+  if (action === "submit" && exam) {
+    const missing = exam.items.flatMap((item, i) => hasAnswer(item) ? [] : [i + 1]);
+    if (missing.length && !confirm(`还有 ${missing.length} 题未答（第 ${missing.join("、")} 题）。确定交卷吗？取消将返回第一道未答题。`)) {
+      sessionStorage.setItem(`cursor-${exam.id}`, String(missing[0] - 1));
+      return render();
+    }
+    submitExam(exam);
+  }
   if (action === "finish-self" && exam) {
     for (const item of exam.items.filter((it) => it.type === "solve")) {
       const boxes = [...app.querySelectorAll(`[data-rubric="${item.qid}"]`)];
